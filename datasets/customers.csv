@@ -1,0 +1,201 @@
+customer_id,full_name,gender,age,occupation,customer_segment,email,phone_number
+CS0001,James Miller,Male,34,Teacher,Standard,cs0001@example.com,(415) 555-0100
+CS0002,Daniel Wilson,Male,21,Self-Employed,VIP,cs0002@example.com,(213) 555-0101
+CS0003,Robert Davis,Male,65,Lawyer,Large Business,cs0003@example.com,(212) 555-0102
+CS0004,Michael Anderson,Male,68,Teacher,Large Business,cs0004@example.com,(562) 555-0103
+CS0005,Emily Taylor,Female,26,Self-Employed,Large Business,cs0005@example.com,(916) 555-0104
+CS0006,Jessica Brown,Female,22,Homemaker,Standard,cs0006@example.com,(713) 555-0105
+CS0007,Susan Thomas,Female,56,Physician,Standard,cs0007@example.com,(214) 555-0106
+CS0008,David Martinez,Male,26,Retired,Small Business,cs0008@example.com,(305) 555-0107
+CS0009,Sarah Johnson,Female,33,Engineer,Standard,cs0009@example.com,(619) 555-0108
+CS0010,William Clark,Male,49,Retired,Small Business,cs0010@example.com,(206) 555-0109
+CS0011,Michael Miller,Male,34,Office Worker,Small Business,cs0011@example.com,(415) 555-0110
+CS0012,Patricia Martinez,Female,33,Homemaker,Large Business,cs0012@example.com,(213) 555-0111
+CS0013,Joseph Taylor,Male,35,Lawyer,Small Business,cs0013@example.com,(212) 555-0112
+CS0014,Sarah Scott,Female,34,Teacher,Large Business,cs0014@example.com,(562) 555-0113
+CS0015,Kevin Davis,Male,70,Retired,Standard,cs0015@example.com,(916) 555-0114
+CS0016,Stephanie Rodriguez,Female,55,Office Worker,Standard,cs0016@example.com,(713) 555-0115
+CS0017,Jessica Miller,Female,47,Teacher,Large Business,cs0017@example.com,(214) 555-0116
+CS0018,Robert Thomas,Male,60,Engineer,VIP,cs0018@example.com,(305) 555-0117
+CS0019,Joseph Hall,Male,58,Student,Large Business,cs0019@example.com,(619) 555-0118
+CS0020,George Miller,Male,23,Physician,Standard,cs0020@example.com,(206) 555-0119
+CS0021,Kevin Thomas,Male,28,Homemaker,VIP,cs0021@example.com,(415) 555-0120
+CS0022,Kevin Rodriguez,Male,54,Physician,Small Business,cs0022@example.com,(213) 555-0121
+CS0023,Linda Lee,Female,27,Physician,VIP,cs0023@example.com,(212) 555-0122
+CS0024,Brian Johnson,Male,57,Physician,Standard,cs0024@example.com,(562) 555-0123
+CS0025,James Baker,Male,41,Self-Employed,VIP,cs0025@example.com,(916) 555-0124
+CS0026,William Green,Male,66,Farmer,Large Business,cs0026@example.com,(713) 555-0125
+CS0027,Mark Smith,Male,26,Retired,Small Business,cs0027@example.com,(214) 555-0126
+CS0028,Thomas Taylor,Male,23,Retired,Small Business,cs0028@example.com,(305) 555-0127
+CS0029,Jennifer Baker,Female,28,Retired,VIP,cs0029@example.com,(619) 555-0128
+CS0030,Margaret Anderson,Female,55,Self-Employed,Standard,cs0030@example.com,(206) 555-0129
+CS0031,Robert Garcia,Male,30,Retired,Large Business,cs0031@example.com,(415) 555-0130
+CS0032,Michael Jones,Male,44,Office Worker,Large Business,cs0032@example.com,(213) 555-0131
+CS0033,Lisa King,Female,29,Physician,Small Business,cs0033@example.com,(212) 555-0132
+CS0034,Thomas Nelson,Male,67,Student,Standard,cs0034@example.com,(562) 555-0133
+CS0035,Daniel Adams,Male,23,Lawyer,Standard,cs0035@example.com,(916) 555-0134
+CS0036,Steven Allen,Male,45,Self-Employed,VIP,cs0036@example.com,(713) 555-0135
+CS0037,Michael Roberts,Male,46,Farmer,Small Business,cs0037@example.com,(214) 555-0136
+CS0038,Nancy Davis,Female,45,Teacher,Small Business,cs0038@example.com,(305) 555-0137
+CS0039,Laura Clark,Female,59,Farmer,Standard,cs0039@example.com,(619) 555-0138
+CS0040,Rebecca Mitchell,Female,28,Student,Standard,cs0040@example.com,(206) 555-0139
+CS0041,Lisa Young,Female,54,Engineer,Standard,cs0041@example.com,(415) 555-0140
+CS0042,John Green,Male,36,Self-Employed,Standard,cs0042@example.com,(213) 555-0141
+CS0043,Robert Wilson,Male,65,Student,VIP,cs0043@example.com,(212) 555-0142
+CS0044,Linda Baker,Female,23,Self-Employed,Large Business,cs0044@example.com,(562) 555-0143
+CS0045,Charles Davis,Male,60,Engineer,VIP,cs0045@example.com,(916) 555-0144
+CS0046,Joseph Carter,Male,27,Self-Employed,VIP,cs0046@example.com,(713) 555-0145
+CS0047,Michael Garcia,Male,47,Teacher,Standard,cs0047@example.com,(214) 555-0146
+CS0048,Thomas Lee,Male,63,Physician,Standard,cs0048@example.com,(305) 555-0147
+CS0049,Matthew Brown,Male,35,Teacher,VIP,cs0049@example.com,(619) 555-0148
+CS0050,Lisa Jones,Female,62,Physician,Small Business,cs0050@example.com,(206) 555-0149
+CS0051,Jennifer Scott,Female,34,Physician,Large Business,cs0051@example.com,(415) 555-0150
+CS0052,Thomas Green,Male,62,Physician,Large Business,cs0052@example.com,(213) 555-0151
+CS0053,Susan King,Female,61,Lawyer,Large Business,cs0053@example.com,(212) 555-0152
+CS0054,Elizabeth Allen,Female,31,Farmer,Small Business,cs0054@example.com,(562) 555-0153
+CS0055,Linda Brown,Female,66,Student,Large Business,cs0055@example.com,(916) 555-0154
+CS0056,Steven Garcia,Male,36,Office Worker,Large Business,cs0056@example.com,(713) 555-0155
+CS0057,Patricia Roberts,Female,47,Self-Employed,Small Business,cs0057@example.com,(214) 555-0156
+CS0058,Laura Martinez,Female,62,Retired,Small Business,cs0058@example.com,(305) 555-0157
+CS0059,Christopher Hill,Male,46,Retired,VIP,cs0059@example.com,(619) 555-0158
+CS0060,Daniel Martinez,Male,39,Engineer,VIP,cs0060@example.com,(206) 555-0159
+CS0061,Jessica Nelson,Female,48,Homemaker,VIP,cs0061@example.com,(415) 555-0160
+CS0062,Margaret Garcia,Female,52,Farmer,Small Business,cs0062@example.com,(213) 555-0161
+CS0063,Thomas Davis,Male,29,Office Worker,Standard,cs0063@example.com,(212) 555-0162
+CS0064,Jennifer Roberts,Female,46,Farmer,VIP,cs0064@example.com,(562) 555-0163
+CS0065,Brian Mitchell,Male,61,Office Worker,Standard,cs0065@example.com,(916) 555-0164
+CS0066,Margaret Thomas,Female,23,Lawyer,VIP,cs0066@example.com,(713) 555-0165
+CS0067,Amanda Garcia,Female,68,Homemaker,Large Business,cs0067@example.com,(214) 555-0166
+CS0068,Ashley Taylor,Female,36,Physician,Small Business,cs0068@example.com,(305) 555-0167
+CS0069,Patricia Taylor,Female,24,Engineer,VIP,cs0069@example.com,(619) 555-0168
+CS0070,Joseph Adams,Male,28,Teacher,VIP,cs0070@example.com,(206) 555-0169
+CS0071,Laura Allen,Female,46,Student,Large Business,cs0071@example.com,(415) 555-0170
+CS0072,Patricia Adams,Female,69,Farmer,Standard,cs0072@example.com,(213) 555-0171
+CS0073,Stephanie Garcia,Female,39,Retired,Large Business,cs0073@example.com,(212) 555-0172
+CS0074,Lisa Martinez,Female,34,Engineer,Large Business,cs0074@example.com,(562) 555-0173
+CS0075,Mary Hall,Female,66,Teacher,Large Business,cs0075@example.com,(916) 555-0174
+CS0076,Amanda Davis,Female,57,Farmer,Standard,cs0076@example.com,(713) 555-0175
+CS0077,Daniel Carter,Male,23,Engineer,Large Business,cs0077@example.com,(214) 555-0176
+CS0078,Sarah Taylor,Female,68,Retired,Small Business,cs0078@example.com,(305) 555-0177
+CS0079,William Nelson,Male,67,Lawyer,Standard,cs0079@example.com,(619) 555-0178
+CS0080,Mark King,Male,35,Physician,Standard,cs0080@example.com,(206) 555-0179
+CS0081,Susan Garcia,Female,62,Self-Employed,VIP,cs0081@example.com,(415) 555-0180
+CS0082,Anthony King,Male,69,Teacher,Small Business,cs0082@example.com,(213) 555-0181
+CS0083,Ashley Hall,Female,45,Physician,Standard,cs0083@example.com,(212) 555-0182
+CS0084,Thomas Allen,Male,70,Farmer,Standard,cs0084@example.com,(562) 555-0183
+CS0085,James Scott,Male,52,Student,Standard,cs0085@example.com,(916) 555-0184
+CS0086,Laura Baker,Female,60,Homemaker,VIP,cs0086@example.com,(713) 555-0185
+CS0087,Patricia Baker,Female,49,Retired,Small Business,cs0087@example.com,(214) 555-0186
+CS0088,Barbara Rodriguez,Female,35,Homemaker,Large Business,cs0088@example.com,(305) 555-0187
+CS0089,William Lee,Male,51,Physician,Small Business,cs0089@example.com,(619) 555-0188
+CS0090,Emily Adams,Female,55,Office Worker,VIP,cs0090@example.com,(206) 555-0189
+CS0091,Thomas Hall,Male,64,Homemaker,Large Business,cs0091@example.com,(415) 555-0190
+CS0092,William Hall,Male,45,Physician,Small Business,cs0092@example.com,(213) 555-0191
+CS0093,Sarah Carter,Female,47,Lawyer,Small Business,cs0093@example.com,(212) 555-0192
+CS0094,Barbara Hill,Female,34,Self-Employed,VIP,cs0094@example.com,(562) 555-0193
+CS0095,Joshua King,Male,33,Homemaker,Small Business,cs0095@example.com,(916) 555-0194
+CS0096,John Taylor,Male,32,Engineer,VIP,cs0096@example.com,(713) 555-0195
+CS0097,Matthew Baker,Male,37,Office Worker,Standard,cs0097@example.com,(214) 555-0196
+CS0098,William Allen,Male,20,Farmer,Small Business,cs0098@example.com,(305) 555-0197
+CS0099,Joshua Roberts,Male,23,Engineer,Large Business,cs0099@example.com,(619) 555-0198
+CS0100,James King,Male,56,Office Worker,VIP,cs0100@example.com,(206) 555-0199
+CS0101,Christopher Walker,Male,27,Lawyer,Large Business,cs0101@example.com,(213) 555-0100
+CS0102,Emily Anderson,Female,48,Homemaker,Small Business,cs0102@example.com,(212) 555-0101
+CS0103,Matthew Mitchell,Male,59,Self-Employed,VIP,cs0103@example.com,(562) 555-0102
+CS0104,Charles Martinez,Male,35,Teacher,Standard,cs0104@example.com,(916) 555-0103
+CS0105,Jessica Martinez,Female,38,Office Worker,VIP,cs0105@example.com,(713) 555-0104
+CS0106,Brian Davis,Male,36,Farmer,VIP,cs0106@example.com,(214) 555-0105
+CS0107,Robert Adams,Male,37,Teacher,Standard,cs0107@example.com,(305) 555-0106
+CS0108,Amanda Hill,Female,48,Self-Employed,Large Business,cs0108@example.com,(619) 555-0107
+CS0109,Susan Baker,Female,48,Self-Employed,Standard,cs0109@example.com,(206) 555-0108
+CS0110,Kevin Baker,Male,25,Physician,Standard,cs0110@example.com,(415) 555-0109
+CS0111,Mary Taylor,Female,53,Homemaker,Small Business,cs0111@example.com,(213) 555-0110
+CS0112,Andrew Allen,Male,50,Student,Large Business,cs0112@example.com,(212) 555-0111
+CS0113,Elizabeth Johnson,Female,46,Homemaker,Small Business,cs0113@example.com,(562) 555-0112
+CS0114,Michelle Carter,Female,25,Student,Small Business,cs0114@example.com,(916) 555-0113
+CS0115,George Rodriguez,Male,62,Lawyer,Large Business,cs0115@example.com,(713) 555-0114
+CS0116,Jennifer Green,Female,59,Homemaker,Large Business,cs0116@example.com,(214) 555-0115
+CS0117,Charles Garcia,Male,38,Homemaker,Large Business,cs0117@example.com,(305) 555-0116
+CS0118,Matthew Lee,Male,39,Lawyer,Standard,cs0118@example.com,(619) 555-0117
+CS0119,Joshua Lee,Male,49,Self-Employed,VIP,cs0119@example.com,(206) 555-0118
+CS0120,Sarah Martinez,Female,50,Homemaker,VIP,cs0120@example.com,(415) 555-0119
+CS0121,Joseph Davis,Male,58,Lawyer,VIP,cs0121@example.com,(213) 555-0120
+CS0122,Margaret Miller,Female,20,Engineer,Small Business,cs0122@example.com,(212) 555-0121
+CS0123,Stephanie Allen,Female,54,Homemaker,Small Business,cs0123@example.com,(562) 555-0122
+CS0124,Linda Young,Female,40,Physician,VIP,cs0124@example.com,(916) 555-0123
+CS0125,Joseph Miller,Male,40,Homemaker,Large Business,cs0125@example.com,(713) 555-0124
+CS0126,Robert Green,Male,52,Farmer,Small Business,cs0126@example.com,(214) 555-0125
+CS0127,Susan Mitchell,Female,20,Teacher,Large Business,cs0127@example.com,(305) 555-0126
+CS0128,Jessica Carter,Female,41,Farmer,Large Business,cs0128@example.com,(619) 555-0127
+CS0129,Margaret Davis,Female,40,Homemaker,Standard,cs0129@example.com,(206) 555-0128
+CS0130,Joshua Martinez,Male,67,Self-Employed,Large Business,cs0130@example.com,(415) 555-0129
+CS0131,Patricia Scott,Female,21,Office Worker,Small Business,cs0131@example.com,(213) 555-0130
+CS0132,Amanda Thomas,Female,29,Physician,Large Business,cs0132@example.com,(212) 555-0131
+CS0133,Kevin Taylor,Male,59,Retired,VIP,cs0133@example.com,(562) 555-0132
+CS0134,Stephanie Young,Female,60,Engineer,Large Business,cs0134@example.com,(916) 555-0133
+CS0135,Andrew Martinez,Male,24,Homemaker,Small Business,cs0135@example.com,(713) 555-0134
+CS0136,Amanda Nelson,Female,39,Physician,Large Business,cs0136@example.com,(214) 555-0135
+CS0137,Karen Thomas,Female,56,Engineer,Small Business,cs0137@example.com,(305) 555-0136
+CS0138,Mark Jones,Male,58,Homemaker,Small Business,cs0138@example.com,(619) 555-0137
+CS0139,Mark Rodriguez,Male,59,Engineer,VIP,cs0139@example.com,(206) 555-0138
+CS0140,Ashley Carter,Female,22,Farmer,Small Business,cs0140@example.com,(415) 555-0139
+CS0141,Jessica Scott,Female,31,Physician,VIP,cs0141@example.com,(213) 555-0140
+CS0142,Sarah Wilson,Female,30,Engineer,Large Business,cs0142@example.com,(212) 555-0141
+CS0143,Anthony Adams,Male,29,Physician,Large Business,cs0143@example.com,(562) 555-0142
+CS0144,Christopher Nelson,Male,36,Lawyer,Standard,cs0144@example.com,(916) 555-0143
+CS0145,Jennifer Thomas,Female,60,Student,Standard,cs0145@example.com,(713) 555-0144
+CS0146,Laura Lee,Female,59,Physician,Standard,cs0146@example.com,(214) 555-0145
+CS0147,David Rodriguez,Male,28,Office Worker,Standard,cs0147@example.com,(305) 555-0146
+CS0148,William Johnson,Male,54,Teacher,Large Business,cs0148@example.com,(619) 555-0147
+CS0149,Steven Martinez,Male,46,Self-Employed,Large Business,cs0149@example.com,(206) 555-0148
+CS0150,Susan Lee,Female,33,Homemaker,Large Business,cs0150@example.com,(415) 555-0149
+CS0151,Laura Anderson,Female,23,Retired,Small Business,cs0151@example.com,(213) 555-0150
+CS0152,Daniel Wright,Male,61,Farmer,Standard,cs0152@example.com,(212) 555-0151
+CS0153,Kevin Hill,Male,24,Lawyer,VIP,cs0153@example.com,(562) 555-0152
+CS0154,James Davis,Male,70,Farmer,Standard,cs0154@example.com,(916) 555-0153
+CS0155,Karen Walker,Female,31,Self-Employed,Standard,cs0155@example.com,(713) 555-0154
+CS0156,Nancy Mitchell,Female,21,Teacher,Small Business,cs0156@example.com,(214) 555-0155
+CS0157,Daniel Brown,Male,67,Self-Employed,Large Business,cs0157@example.com,(305) 555-0156
+CS0158,Anthony Miller,Male,48,Lawyer,VIP,cs0158@example.com,(619) 555-0157
+CS0159,Nancy Johnson,Female,61,Office Worker,Standard,cs0159@example.com,(206) 555-0158
+CS0160,Ashley Clark,Female,65,Homemaker,Standard,cs0160@example.com,(415) 555-0159
+CS0161,Mark Green,Male,28,Engineer,Small Business,cs0161@example.com,(213) 555-0160
+CS0162,Laura Scott,Female,52,Farmer,Large Business,cs0162@example.com,(212) 555-0161
+CS0163,Amanda Taylor,Female,48,Physician,Large Business,cs0163@example.com,(562) 555-0162
+CS0164,John Clark,Male,40,Retired,Small Business,cs0164@example.com,(916) 555-0163
+CS0165,Jennifer Wilson,Female,24,Self-Employed,Standard,cs0165@example.com,(713) 555-0164
+CS0166,Brian Adams,Male,55,Office Worker,Small Business,cs0166@example.com,(214) 555-0165
+CS0167,Laura Wilson,Female,66,Office Worker,Small Business,cs0167@example.com,(305) 555-0166
+CS0168,Christopher Wilson,Male,29,Homemaker,VIP,cs0168@example.com,(619) 555-0167
+CS0169,Daniel Young,Male,68,Engineer,VIP,cs0169@example.com,(206) 555-0168
+CS0170,Andrew Hall,Male,58,Engineer,Standard,cs0170@example.com,(415) 555-0169
+CS0171,Michelle Brown,Female,20,Teacher,VIP,cs0171@example.com,(213) 555-0170
+CS0172,Daniel Hall,Male,25,Lawyer,VIP,cs0172@example.com,(212) 555-0171
+CS0173,Robert Carter,Male,43,Engineer,Small Business,cs0173@example.com,(562) 555-0172
+CS0174,William Davis,Male,30,Farmer,Standard,cs0174@example.com,(916) 555-0173
+CS0175,Rebecca Davis,Female,58,Homemaker,Large Business,cs0175@example.com,(713) 555-0174
+CS0176,Linda Garcia,Female,47,Self-Employed,Small Business,cs0176@example.com,(214) 555-0175
+CS0177,Michael Mitchell,Male,34,Retired,Standard,cs0177@example.com,(305) 555-0176
+CS0178,Brian Martinez,Male,68,Engineer,Small Business,cs0178@example.com,(619) 555-0177
+CS0179,Stephanie King,Female,31,Teacher,Large Business,cs0179@example.com,(206) 555-0178
+CS0180,Jessica King,Female,24,Retired,Standard,cs0180@example.com,(415) 555-0179
+CS0181,Susan Rodriguez,Female,56,Retired,Large Business,cs0181@example.com,(213) 555-0180
+CS0182,Michelle Smith,Female,21,Student,VIP,cs0182@example.com,(212) 555-0181
+CS0183,Patricia Thomas,Female,26,Physician,Large Business,cs0183@example.com,(562) 555-0182
+CS0184,Margaret Martinez,Female,39,Student,VIP,cs0184@example.com,(916) 555-0183
+CS0185,Thomas Garcia,Male,53,Lawyer,VIP,cs0185@example.com,(713) 555-0184
+CS0186,David Scott,Male,29,Engineer,VIP,cs0186@example.com,(214) 555-0185
+CS0187,Charles Lee,Male,69,Homemaker,Large Business,cs0187@example.com,(305) 555-0186
+CS0188,Margaret Roberts,Female,60,Student,VIP,cs0188@example.com,(619) 555-0187
+CS0189,Susan Miller,Female,70,Engineer,Standard,cs0189@example.com,(206) 555-0188
+CS0190,Ashley King,Female,48,Office Worker,Standard,cs0190@example.com,(415) 555-0189
+CS0191,Stephanie Anderson,Female,49,Farmer,Standard,cs0191@example.com,(213) 555-0190
+CS0192,Susan Allen,Female,52,Teacher,Standard,cs0192@example.com,(212) 555-0191
+CS0193,John Hall,Male,22,Physician,Large Business,cs0193@example.com,(562) 555-0192
+CS0194,Robert Mitchell,Male,43,Student,Small Business,cs0194@example.com,(916) 555-0193
+CS0195,Joseph Jones,Male,70,Student,Standard,cs0195@example.com,(713) 555-0194
+CS0196,Barbara Brown,Female,36,Farmer,VIP,cs0196@example.com,(214) 555-0195
+CS0197,Ashley Hill,Female,39,Retired,VIP,cs0197@example.com,(305) 555-0196
+CS0198,Laura Green,Female,61,Student,VIP,cs0198@example.com,(619) 555-0197
+CS0199,Barbara King,Female,21,Student,Small Business,cs0199@example.com,(206) 555-0198
+CS0200,Joshua Miller,Male,34,Teacher,VIP,cs0200@example.com,(415) 555-0199

@@ -1,0 +1,1021 @@
+transaction_id,customer_id,transaction_date,transaction_time,transaction_type,amount_usd,city,state,transaction_channel,transaction_status,notes
+T000508,CS0124,2024-02-17,16:16,Foreign Currency Purchase,6628.69,San Francisco,CA,Mobile App,Successful,
+T000082,CS0198,2024-01-08,16:04,Deposit,829.53,Miami,FL,ATM,Successful,
+T000091,CS0033,2024-01-24,13:07,Transfer,6164.03,Dallas,TX,Online Banking,Successful,
+T000193,CS0095,2024-06-30,16:02,Transfer,2320.21,San Diego,CA,POS,Successful,
+T000474,CS0133,2024-06-02,17:27,Withdrawal,6619.13,Dallas,TX,POS,Successful,
+T000568,CS0177,2024-05-09,08:19,Deposit,5008.35,Seattle,WA,ATM,Successful,
+T000034,CS0178,2024-03-01,12:10,Bill Payment,7556.39,Sacramento,CA,Bank Teller,Successful,
+T000388,CS0183,2024-05-17,17:10,Deposit,6775.96,Dallas,TX,Mobile App,Successful,
+T000128,CS0124,2024-05-04,08:04,Deposit,-180.10,Seattle,WA,Bank Teller,Successful,
+T000875,CS0045,2024-01-11,08:51,Foreign Currency Purchase,5337.49,Dallas,TX,ATM,Successful,
+T000189,CS0035,2024-03-05,15:35,Deposit,6086.91,Los Angeles,CA,ATM,Successful,Electricity Bill Payment
+T000240,CS0149,2024-03-20,16:49,Transfer,5040.34,,,Bank Teller,Successful,
+T000906,CS0054,2024-05-16,15:38,Foreign Currency Purchase,5934.11,SAN FRANCISCO,CA,Bank Teller,Successful,
+T000252,CS0075,2024-06-14,14:42,Withdrawal,1148.41,Houston,TX,ATM,Successful,
+T000529,CS0071,2024-06-05,15:11,Deposit,5316.26,Los Angeles,CA,POS,Successful,
+T000922,CS0144,2024-06-05,12:00,Transfer,5550.13,Los Angeles,CA,ATM,Successful,
+T000144,CS0043,2024-05-17,11:42,Withdrawal,1117.91,Long Beach,CA,ATM,Successful,
+T000270,CS0029,2024-06-27,11:33,Transfer,5815.61,Los Angeles,CA,Online Banking,Successful,
+T000315,CS0033,2024-05-07,13:59,Bill Payment,6583.30,Sacramento,CA,Mobile App,Successful,
+T000987,CS0148,2024-06-20,16:37,Deposit,87.64,Seattle,WA,Mobile App,Pending,
+T000402,CS0110,2024-03-27,13:52,Withdrawal,4065.42,,,Bank Teller,Successful,
+T000821,CS0046,2024-06-10,15:41,Bill Payment,3957.25,Long Beach,CA,ATM,Successful,
+T000338,CS0073,2024-02-24,16:21,Withdrawal,5799.48,Seattle,WA,Bank Teller,Successful,
+T000859,CS0029,2024-04-27,10:13,Foreign Currency Purchase,247.25,Los Angeles,CA,POS,Successful,
+T000888,CS0143,2024-05-10,08:58,Withdrawal,3245.65,Miami,FL,Online Banking,Successful,
+T000301,CS0017,2024-06-11,12:41,Withdrawal,4359.95,Long Beach,CA,Mobile App,Successful,
+T000132,CS0184,2024-06-17,09:48,Withdrawal,50506.21,Sacramento,CA,Online Banking,Successful,
+T000692,CS0037,16/03/2024,14:05,Deposit,1587.00,Miami,FL,POS,Successful,March Salary
+T000262,CS0050,2024-06-10,13:08,Transfer,1467.67,San Francisco,CA,Mobile App,Successful,
+T000403,CS0036,2024-01-07,12:44,Withdrawal,7076.63,Miami,FL,Online Banking,Failed,
+T000427,CS0196,2024-05-14,13:53,Withdrawal,4540.95,Miami,FL,Online Banking,Successful,
+T000080,CS0131,2024-02-22,13:25,Foreign Currency Purchase,7314.78,San Francisco,CA,Mobile App,Successful,
+T000238,CS0109,2024-06-08,16:52,Bill Payment,4562.95,SEATTLE,WA,Mobile App,Successful,Family Transfer
+T000930,CS0153,2024-01-09,13:06,Transfer,7846.97,New York,NY,Mobile App,Successful,
+T000234,CS0098,2024-03-24,09:13,Withdrawal,6832.42,New York,NY,ATM,Successful,
+T000601,CS0017,2024-03-28,10:17,Foreign Currency Purchase,6981.29,Long Beach,CA,Online Banking,Successful,
+T000608,CS0050,2024-04-11,17:42,Withdrawal,5089.12,Seattle,WA,Bank Teller,Successful,
+T000257,CS0005,2024-05-04,22:45,Foreign Currency Purchase,5113.14,Los Angeles,CA,POS,Successful,
+T000867,CS0006,2024-04-15,12:33,Transfer,1704.94,New York,NY,,Pending,
+T000035,CS0156,2024-04-05,15:48,Foreign Currency Purchase,2659.14,Seattle,WA,ATM,Successful,
+T000451,CS0099,2024-04-17,15:34,Foreign Currency Purchase,6240.05,Dallas,TX,Mobile App,Pending,
+T000530,CS0113,2024-05-28,11:03,Deposit,-122.56,San Diego,CA,Bank Teller,Successful,
+T000655,CS0169,2024-06-30,16:05,Deposit,7541.88,San Diego,CA,Mobile App,Successful,
+T000484,CS0027,2024-05-23,09:36,Bill Payment,3439.28,Long Beach,CA,ATM,Successful,
+T000360,CS0088,2024-01-14,11:04,Foreign Currency Purchase,6716.63,Miami,FL,Online Banking,Successful,
+T000282,CS0025,2024-05-16,08:08,Foreign Currency Purchase,4425.76,Houston,TX,Mobile App,Successful,
+T000404,CS0012,2024-03-24,15:25,Foreign Currency Purchase,5114.32,San Francisco,CA,Mobile App,Successful,
+T000123,CS0162,2024-01-03,16:17,Foreign Currency Purchase,1128.51,San Diego,CA,Online Banking,Successful,
+T000471,CS0046,2024-04-27,17:10,Foreign Currency Purchase,7084.46,Dallas,TX,Online Banking,Successful,
+T000677,CS0052,2024-04-30,12:44,Bill Payment,4560.19,Dallas,TX,Bank Teller,Successful,
+T000390,CS0159,2024-01-21,12:12,Withdrawal,2558.19,Seattle,WA,Bank Teller,Successful,
+T000555,CS0054,2024-05-23,13:41,Withdrawal,5525.66,San Diego,CA,Online Banking,Successful,May Salary
+T000314,CS0098,2024-03-18,10:57,Foreign Currency Purchase,1825.93,San Diego,CA,ATM,Successful,Family Transfer
+T000347,CS0022,2024-05-16,08:31,Transfer,260.31,San Diego,CA,Online Banking,Successful,
+T000449,CS0160,2024-03-14,15:42,Deposit,7639.60,San Francisco,CA,Mobile App,Successful,
+T000423,CS0137,2024-05-21,15:37,Withdrawal,7660.17,Los Angeles,CA,POS,Successful,
+T000751,CS0039,2024-05-18,10:03,Transfer,3131.13,Houston,TX,Bank Teller,Successful,May Salary
+T000781,CS0070,2024-05-30,17:36,Foreign Currency Purchase,6708.80,Long Beach,CA,Bank Teller,Successful,
+T000879,CS0147,2024-05-11,17:28,Withdrawal,4774.32,New York,NY,POS,Successful,
+T000710,CS0184,2024-01-01,09:31,Withdrawal,3293.62,Long Beach,CA,Mobile App,Successful,Family Transfer
+T000236,CS0001,2024-06-29,09:55,Deposit,7542.05,Seattle,WA,ATM,Successful,June Salary
+T000383,CS0191,2024-04-12,08:16,Transfer,7199.24,Miami,FL,POS,Successful,
+T000196,CS0186,2024-01-09,16:08,Deposit,39059.92,Long Beach,CA,Bank Teller,Successful,Loan Repayment
+T000634,CS0053,2024-04-23,13:00,Transfer,6750.96,Seattle,WA,Bank Teller,Successful,
+T000271,CS0166,2024-03-26,13:31,Foreign Currency Purchase,5891.14,Miami,FL,Bank Teller,Successful,
+T000470,CS0049,2024-06-22,13:01,Deposit,1341.44,Miami,FL,ATM,Successful,
+T000004,CS0116,2024-03-30,14:32,Deposit,4027.59,LONG BEACH,CA,Bank Teller,Successful,
+T000832,CS0009,2024-06-03,16:27,Foreign Currency Purchase,3135.90,Los Angeles,CA,POS,Successful,
+T000507,CS0185,2024-01-02,11:07,Transfer,71865.22,San Francisco,CA,Online Banking,Successful,Loan Repayment
+T000096,CS0057,2024-01-06,02:12,Withdrawal,3476.51,NEW YORK,NY,Mobile App,Successful,
+T000805,CS0086,2024-04-30,12:52,Foreign Currency Purchase,4463.51,New York,NY,ATM,Successful,
+T000493,CS0104,2024-02-15,15:33,Bill Payment,2675.02,San Francisco,CA,Online Banking,Successful,
+T000216,CS0187,2024-04-24,10:12,Transfer,4926.64,Miami,FL,Online Banking,Successful,
+T000049,CS0173,2024-04-20,09:58,Transfer,6656.85,San Diego,CA,ATM,Successful,
+T000389,CS0124,2024-01-18,17:28,Bill Payment,5407.43,  Seattle  ,WA,Online Banking,Successful,
+T000038,CS0096,2024-04-07,14:24,Transfer,5792.69,Los Angeles,CA,Mobile App,Successful,
+T000893,CS0143,2024-04-11,14:45,Withdrawal,3520.16,Houston,TX,Online Banking,Successful,April Salary
+T000011,CS0090,24/04/2024,13:39,Bill Payment,617.88,San Francisco,CA,POS,Successful,
+T000946,CS0132,2024-02-05,10:00,Transfer,3164.66,San Diego,CA,Mobile App,Successful,
+T000525,CS0099,06/05/2024,15:02,Withdrawal,4630.74,San Diego,CA,POS,Successful,
+T000599,CS0076,2024-02-09,10:38,Deposit,2449.25,New York,NY,Mobile App,Successful,
+T000009,CS0080,2024-05-11,15:16,Transfer,3834.98,New York,NY,Online Banking,Successful,
+T000706,CS0142,2024-05-18,13:26,Withdrawal,3732.58,Sacramento,CA,ATM,Successful,
+T000179,CS0100,2024-03-20,15:40,Withdrawal,308.78,New York,NY,Bank Teller,Successful,
+T000371,CS0052,2024-04-25,12:27,Bill Payment,4018.95,Sacramento,CA,Online Banking,Successful,
+T000460,CS0168,2024-02-06,16:33,Foreign Currency Purchase,3667.92,Miami,FL,Bank Teller,Pending,
+T000591,CS0176,2024-06-11,16:34,Bill Payment,4983.24,,,Mobile App,Successful,
+T000573,CS0086,2024-03-27,13:19,Withdrawal,235.54,Miami,FL,POS,Successful,
+T000927,CS0104,2024-02-26,12:13,Deposit,2599.99,Houston,TX,POS,Successful,
+T000799,CS0011,2024-04-09,14:10,Deposit,3122.42,New York,NY,Bank Teller,Successful,
+T000502,CS0021,2024-03-15,13:15,Bill Payment,1055.76,Sacramento,CA,Mobile App,Successful,
+T000750,CS0031,2024-03-19,15:59,Bill Payment,2526.49,Sacramento,CA,Bank Teller,Successful,Family Transfer
+T000318,CS0174,2024-01-25,09:25,Deposit,3475.97,LOS ANGELES,CA,ATM,Failed,
+T000040,CS0062,2024-02-22,15:38,Transfer,4715.33,Long Beach,CA,Online Banking,Successful,
+T000353,CS0070,2024-03-03,11:29,Foreign Currency Purchase,1437.87,  New York  ,NY,Online Banking,Successful,
+T000717,CS0178,2024-04-04,15:02,Deposit,720.75,San Francisco,CA,Bank Teller,Successful,Family Transfer
+T000410,CS0075,2024-06-29,13:09,Withdrawal,2418.69,New York,NY,ATM,Successful,Family Transfer
+T000936,CS0045,2024-05-19,11:58,Deposit,492.75,Houston,TX,ATM,Successful,
+T000979,CS0167,2024-05-19,11:40,Foreign Currency Purchase,3317.36,Long Beach,CA,ATM,Successful,
+T000263,CS0157,2024-02-13,11:05,Bill Payment,2326.03,Seattle,WA,Online Banking,Successful,
+T000732,CS0139,2024-03-10,14:50,Foreign Currency Purchase,-174.31,Seattle,WA,Mobile App,Successful,
+T000268,CS0139,2024-01-30,17:55,Withdrawal,3442.95,Houston,TX,ATM,Successful,
+T000804,CS0105,2024-05-21,08:00,Withdrawal,-13.86,Seattle,WA,Online Banking,Failed,
+T000381,CS0188,2024-04-20,10:44,Foreign Currency Purchase,470.84,Long Beach,CA,POS,Successful,
+T000281,CS0092,2024-01-13,09:32,Withdrawal,1016.78,Seattle,WA,Bank Teller,Successful,
+T000730,CS0099,2024-02-22,10:05,Foreign Currency Purchase,2898.19,Miami,FL,ATM,Successful,
+T000227,CS0023,2024-03-26,16:49,Deposit,6861.61,Long Beach,CA,Bank Teller,Successful,Family Transfer
+T000491,CS0099,2024-04-25,14:12,Transfer,3299.96,Seattle,WA,Online Banking,Successful,April Salary
+T000594,CS0052,2024-03-23,08:13,Foreign Currency Purchase,6479.34,Miami,FL,ATM,Successful,
+T000124,CS0052,2024-04-01,08:35,Bill Payment,5163.09,  Houston  ,TX,Online Banking,Successful,April Salary
+T000465,CS0188,2024-01-28,14:12,Bill Payment,6491.37,,,Online Banking,Successful,
+T000012,CS0113,2024-01-09,13:23,Bill Payment,1649.53,Miami,FL,Online Banking,Successful,
+T000346,CS0022,2024-02-19,08:36,Foreign Currency Purchase,202.40,San Francisco,CA,Online Banking,Successful,
+T000862,CS0115,2024-02-04,16:48,Bill Payment,6691.13,Long Beach,CA,ATM,Pending,Online Shopping
+T000046,CS0142,2024-05-29,10:12,Deposit,2640.51,Miami,FL,Bank Teller,Successful,
+T000355,CS0095,2024-02-19,08:48,Deposit,2058.34,San Francisco,CA,Mobile App,Successful,
+T000550,CS0064,04/01/2024,16:06,Foreign Currency Purchase,1687.19,Sacramento,CA,,Successful,
+T000495,CS0177,2024-03-02,10:11,Deposit,138.74,Miami,FL,Bank Teller,Failed,
+T000891,CS0064,2024-06-27,17:35,Bill Payment,6092.49,Sacramento,CA,Bank Teller,Successful,June Salary
+T000468,CS0178,2024-05-26,04:57,Foreign Currency Purchase,6213.48,Seattle,WA,,Successful,
+T000572,CS0056,2024-04-29,16:42,Withdrawal,3470.09,Houston,TX,Online Banking,Successful,Loan Repayment
+T000379,CS0034,2024-02-22,15:10,Foreign Currency Purchase,2181.40,San Diego,CA,,Successful,
+T000450,CS0123,2024-01-18,12:09,Transfer,4136.09,Houston,TX,ATM,Successful,
+T000247,CS0056,2024-06-02,09:05,Foreign Currency Purchase,6958.84,Seattle,WA,Online Banking,Successful,
+T000697,CS0127,2024-01-07,16:04,Transfer,2466.30,Seattle,WA,Online Banking,Successful,
+T000396,CS0042,2024-02-19,13:32,Bill Payment,621.60,Dallas,TX,Mobile App,Successful,Electricity Bill Payment
+T000756,CS0119,2024-06-17,13:28,Withdrawal,7597.48,Dallas,TX,POS,Successful,
+T000790,CS0131,2024-06-04,16:35,Transfer,2790.06,Sacramento,CA,Mobile App,Successful,
+T000569,CS0161,2024-01-06,11:40,Deposit,2651.27,Sacramento,CA,Mobile App,Successful,
+T000624,CS0139,2024-04-06,10:10,Transfer,39129.76,San Francisco,CA,ATM,Successful,
+T000678,CS0172,2024-01-22,16:57,Transfer,1151.44,Long Beach,CA,Mobile App,Successful,
+T000933,CS0087,2024-02-24,13:51,Foreign Currency Purchase,6633.81,Houston,TX,ATM,Successful,
+T000682,CS0076,2024-06-02,11:27,Deposit,5698.75,New York,NY,Bank Teller,Successful,
+T000826,CS0014,2024-03-01,09:25,Bill Payment,4975.63,Miami,FL,Mobile App,Successful,
+T000988,CS0133,2024-03-30,14:23,Deposit,1351.27,New York,NY,Bank Teller,Successful,
+T000160,CS0129,2024-01-31,17:34,Transfer,6973.07,Dallas,TX,Online Banking,Successful,
+T000720,CS0161,2024-05-18,10:54,Foreign Currency Purchase,5131.14,San Diego,CA,Mobile App,Successful,
+T000265,CS0056,2024-02-03,09:01,Bill Payment,4933.51,Seattle,WA,ATM,Successful,
+T000057,CS0086,2024-06-07,15:21,Bill Payment,6384.25,Los Angeles,CA,Mobile App,Successful,
+T000375,CS0119,2024-03-28,11:27,Bill Payment,5998.28,New York,NY,Mobile App,Successful,
+T000739,CS0018,2024-04-06,16:51,Bill Payment,5815.98,Dallas,TX,POS,Successful,
+T000482,CS0028,2024-06-04,13:23,Transfer,5492.65,,,POS,Successful,
+T000762,CS0021,2024-03-25,08:06,Withdrawal,1816.87,Sacramento,CA,ATM,Successful,
+T000970,CS0057,2024-05-22,10:45,Transfer,6769.44,Dallas,TX,POS,Successful,
+T000664,CS0130,2024-01-17,13:42,Bill Payment,2641.00,Seattle,WA,Mobile App,Successful,
+T000723,CS0088,2024-03-18,12:54,Bill Payment,7394.19,Seattle,WA,POS,Successful,
+T000691,CS0125,2024-03-21,11:59,Foreign Currency Purchase,652.29,Long Beach,CA,Mobile App,Failed,
+T000075,CS0003,2024-06-27,14:44,Withdrawal,961.19,San Francisco,CA,Bank Teller,Successful,
+T000174,CS0051,2024-02-07,15:51,Transfer,6773.57,San Diego,CA,ATM,Successful,
+T000013,CS0030,2024-01-07,14:58,Foreign Currency Purchase,7561.55,Miami,FL,ATM,Successful,
+T000118,CS0014,2024-02-08,14:36,Bill Payment,1938.57,San Francisco,CA,Mobile App,Successful,
+T000147,CS0035,2024-04-10,12:40,Withdrawal,7833.06,  Houston  ,TX,POS,Successful,
+T000291,CS0171,2024-06-03,16:17,Withdrawal,2693.76,Miami,FL,,Successful,Electricity Bill Payment
+T000415,CS0147,2024-05-02,17:11,Bill Payment,4658.35,Sacramento,CA,Online Banking,Successful,
+T000296,CS0022,2024-06-25,13:10,Transfer,7064.73,Dallas,TX,,Pending,
+T000031,CS0107,2024-02-15,14:50,Bill Payment,3110.13,NEW YORK,NY,Online Banking,Successful,
+T000586,CS0200,2024-02-17,17:25,Withdrawal,4374.09,LONG BEACH,CA,Mobile App,Successful,Electricity Bill Payment
+T000849,CS0045,2024-06-30,10:12,Transfer,6929.22,,,Online Banking,Successful,
+T000007,CS0140,2024-05-09,08:24,Bill Payment,4010.30,Sacramento,CA,Online Banking,Successful,
+T000480,CS0040,2024-02-25,11:01,Deposit,7428.02,Los Angeles,CA,Online Banking,Successful,
+T000749,CS0130,2024-04-02,17:21,Deposit,5168.56,San Francisco,CA,Online Banking,Successful,Online Shopping
+T000374,CS0073,2024-03-29,14:52,Foreign Currency Purchase,-176.02,Los Angeles,CA,Mobile App,Successful,
+T000511,CS0132,2024-01-17,17:21,Bill Payment,2990.65,Sacramento,CA,ATM,Successful,
+T000688,CS0177,2024-02-02,09:01,Bill Payment,3504.55,Long Beach,CA,ATM,Successful,Electricity Bill Payment
+T000562,CS0062,2024-05-23,15:22,Deposit,841.66,Seattle,WA,Bank Teller,Successful,
+T000616,CS0190,2024-02-08,17:21,Bill Payment,4644.83,,,POS,Successful,
+T000094,CS0136,2024-04-01,10:06,Withdrawal,7916.12,New York,NY,POS,Successful,
+T000798,CS0159,2024-06-22,17:41,Deposit,2608.15,Dallas,TX,POS,Successful,
+T000583,CS0163,2024-01-10,08:34,Bill Payment,1017.47,Los Angeles,CA,ATM,Successful,
+T000069,CS0090,2024-01-23,11:13,Foreign Currency Purchase,6554.64,Dallas,TX,Mobile App,Successful,
+T000295,CS0008,31/05/2024,13:51,Foreign Currency Purchase,3666.21,Dallas,TX,Bank Teller,Successful,
+T000989,CS0058,2024-05-25,13:06,Withdrawal,4957.01,Houston,TX,POS,Successful,
+T000186,CS0054,2024-05-01,13:10,Transfer,1313.48,Sacramento,CA,Bank Teller,Successful,
+T000067,CS0050,2024-04-08,15:26,Bill Payment,5249.37,Los Angeles,CA,Mobile App,Successful,
+T000461,CS0175,2024-04-09,17:04,Withdrawal,1047.89,New York,NY,POS,Successful,
+T000995,CS0028,2024-02-25,22:14,Withdrawal,729.15,San Francisco,CA,ATM,Successful,
+T000311,CS0146,31/01/2024,15:52,Bill Payment,2047.95,Sacramento,CA,Mobile App,Successful,
+T000541,CS0171,2024-03-12,16:48,Withdrawal,5798.38,  San Diego  ,CA,Online Banking,Successful,
+T000912,CS0063,2024-06-13,08:50,Bill Payment,5911.14,Los Angeles,CA,POS,Failed,
+T000373,CS0059,2024-01-26,16:12,Deposit,3252.38,Sacramento,CA,Mobile App,Successful,Online Shopping
+T000439,CS0006,2024-02-12,10:18,Transfer,7451.66,Long Beach,CA,POS,Successful,
+T000014,CS0023,2024-06-23,13:45,Transfer,3222.76,Los Angeles,CA,Mobile App,Successful,Loan Repayment
+T000087,CS0134,2024-04-15,09:37,Transfer,4236.31,San Francisco,CA,Mobile App,Successful,
+T000910,CS0143,2024-02-24,09:00,Withdrawal,176.78,San Francisco,CA,ATM,Pending,
+T000816,CS0172,2024-06-18,11:57,Foreign Currency Purchase,189.90,Sacramento,CA,ATM,Successful,
+T000746,CS0146,2024-03-06,09:10,Transfer,711.63,Long Beach,CA,ATM,Successful,
+T000393,CS0074,2024-05-27,12:55,Bill Payment,4278.12,Dallas,TX,POS,Successful,
+T000276,CS0155,2024-06-03,13:25,Withdrawal,4147.85,HOUSTON,TX,Bank Teller,Successful,
+T000727,CS0101,2024-01-01,12:59,Bill Payment,6268.18,Sacramento,CA,Bank Teller,Successful,
+T000126,CS0170,2024-06-14,15:39,Deposit,3681.96,Los Angeles,CA,ATM,Successful,
+T000362,CS0110,2024-06-07,08:29,Foreign Currency Purchase,1104.62,New York,NY,Mobile App,Successful,
+T000129,CS0124,2024-03-29,10:53,Foreign Currency Purchase,127.04,Los Angeles,CA,ATM,Successful,
+T000030,CS0041,2024-04-14,15:30,Withdrawal,3066.62,New York,NY,POS,Successful,
+T000104,CS0058,2024-03-09,09:05,Deposit,6334.14,Long Beach,CA,POS,Successful,
+T000026,CS0029,18/02/2024,10:26,Withdrawal,5065.83,New York,NY,POS,Successful,February Salary
+T000081,CS0080,2024-06-19,09:00,Withdrawal,3724.72,San Diego,CA,Bank Teller,Successful,
+T000623,CS0094,2024-01-29,11:19,Bill Payment,2849.36,Seattle,WA,,Successful,
+T000036,CS0130,2024-02-21,13:54,Foreign Currency Purchase,7699.85,Seattle,WA,ATM,Successful,Loan Repayment
+T000214,CS0035,2024-04-10,10:29,Foreign Currency Purchase,4884.12,San Francisco,CA,Mobile App,Successful,
+T000531,CS0147,2024-04-05,09:41,Bill Payment,3508.20,Seattle,WA,ATM,Successful,Online Shopping
+T000592,CS0175,2024-01-26,14:26,Withdrawal,1489.91,Seattle,WA,POS,Pending,
+T000770,CS0055,2024-05-29,12:19,Foreign Currency Purchase,857.38,San Diego,CA,POS,Successful,
+T000561,CS0001,2024-02-29,17:09,Withdrawal,3473.81,San Francisco,CA,POS,Successful,
+T000559,CS0163,2024-05-23,08:59,Withdrawal,4577.92,Seattle,WA,ATM,Successful,
+T000949,CS0013,2024-04-14,08:22,Foreign Currency Purchase,4908.12,Miami,FL,Online Banking,Successful,
+T000736,CS0043,2024-05-13,17:03,Foreign Currency Purchase,7959.45,Los Angeles,CA,ATM,Successful,
+T000422,CS0045,2024-05-14,15:06,Foreign Currency Purchase,3029.92,San Diego,CA,Online Banking,Successful,
+T000575,CS0179,2024-05-14,10:08,Deposit,972.65,Sacramento,CA,Bank Teller,Pending,Electricity Bill Payment
+T000612,CS0073,2024-01-29,09:20,Bill Payment,6335.02,Sacramento,CA,ATM,Successful,
+T000656,CS0104,2024-04-21,15:06,Deposit,3286.55,Miami,FL,Online Banking,Successful,
+T000577,CS0119,2024-06-29,14:08,Deposit,3514.34,Sacramento,CA,ATM,Successful,
+T000652,CS0079,2024-01-08,13:54,Transfer,6668.57,Miami,FL,Bank Teller,Successful,Loan Repayment
+T000143,CS0083,2024-04-07,14:16,Foreign Currency Purchase,-177.43,Houston,TX,ATM,Successful,
+T000089,CS0031,2024-01-24,17:02,Withdrawal,981.39,Long Beach,CA,Online Banking,Successful,
+T000846,CS0035,2024-01-02,12:23,Withdrawal,783.13,Long Beach,CA,Online Banking,Failed,
+T000667,CS0093,2024-02-27,10:24,Deposit,226.81,Dallas,TX,ATM,Successful,Online Shopping
+T000902,CS0040,2024-04-24,15:43,Foreign Currency Purchase,4841.89,Miami,FL,Mobile App,Successful,
+T000513,CS0060,2024-03-01,14:48,Bill Payment,2691.55,San Francisco,CA,ATM,Successful,
+T000669,CS0159,2024-04-03,14:23,Deposit,1168.62,San Diego,CA,POS,Successful,
+T000938,CS0149,2024-06-27,11:01,Transfer,1689.66,Houston,TX,Bank Teller,Successful,
+T000070,CS0044,2024-03-23,17:17,Foreign Currency Purchase,1024.47,Los Angeles,CA,Online Banking,Successful,
+T000898,CS0065,2024-05-16,08:00,Foreign Currency Purchase,60766.57,Seattle,WA,ATM,Successful,
+T000863,CS0199,2024-05-13,12:11,Transfer,-191.36,Dallas,TX,Bank Teller,Successful,
+T000041,CS0148,2024-06-02,11:19,Withdrawal,4442.57,Sacramento,CA,POS,Successful,
+T000127,CS0043,2024-01-29,10:06,Bill Payment,6110.98,Miami,FL,Bank Teller,Successful,
+T000803,CS0051,2024-05-06,13:14,Transfer,7769.03,San Francisco,CA,POS,Successful,May Salary
+T000163,CS0143,2024-05-03,15:16,Deposit,4276.89,Los Angeles,CA,Mobile App,Successful,
+T000998,CS0185,2024-04-15,16:29,Transfer,6831.67,Miami,FL,Online Banking,Successful,
+T000864,CS0097,02/02/2024,11:44,Deposit,4087.54,San Francisco,CA,Online Banking,Successful,February Salary
+T000615,CS0086,2024-06-11,09:35,Transfer,944.00,Seattle,WA,Mobile App,Successful,
+T000523,CS0183,2024-03-18,12:55,Withdrawal,7494.27,San Diego,CA,ATM,Successful,March Salary
+T000806,CS0019,2024-02-01,17:18,Transfer,4264.78,San Diego,CA,POS,Successful,Electricity Bill Payment
+T000883,CS0183,2024-01-31,17:27,Transfer,5927.42,Long Beach,CA,POS,Successful,
+T000354,CS0138,2024-01-21,09:34,Transfer,4782.05,San Francisco,CA,POS,Successful,Loan Repayment
+T000948,CS0013,2024-03-11,11:54,Withdrawal,3858.61,Los Angeles,CA,Bank Teller,Successful,Online Shopping
+T000819,CS0070,2024-06-09,10:30,Withdrawal,77356.40,San Diego,CA,ATM,Successful,
+T000367,CS0185,2024-02-14,10:12,Transfer,1088.52,New York,NY,Online Banking,Successful,
+T000640,CS0179,2024-06-11,11:35,Foreign Currency Purchase,3744.41,Los Angeles,CA,Bank Teller,Successful,
+T000499,CS0116,2024-05-14,13:56,Deposit,2968.18,Sacramento,CA,Bank Teller,Successful,
+T000500,CS0089,2024-03-14,03:09,Bill Payment,3113.51,Seattle,WA,ATM,Pending,Online Shopping
+T000101,CS0042,2024-01-20,09:21,Foreign Currency Purchase,7566.56,New York,NY,POS,Successful,January Salary
+T000350,CS0167,2024-02-02,09:54,Foreign Currency Purchase,4010.33,San Diego,CA,POS,Successful,
+T000372,CS0087,2024-04-19,13:51,Bill Payment,1930.07,Miami,FL,Bank Teller,Successful,Online Shopping
+T000369,CS0151,2024-02-18,10:20,Withdrawal,1359.84,San Diego,CA,Mobile App,Successful,Loan Repayment
+T000440,CS0200,2024-04-09,10:00,Withdrawal,97.15,San Diego,CA,POS,Successful,Electricity Bill Payment
+T000153,CS0129,2024-01-03,17:43,Withdrawal,1711.64,Los Angeles,CA,Mobile App,Successful,
+T000994,CS0157,2024-03-12,15:48,Deposit,1714.44,Long Beach,CA,Mobile App,Successful,
+T000221,CS0060,2024-06-30,09:01,Bill Payment,2228.20,Seattle,WA,Bank Teller,Successful,
+T000641,CS0079,2024-01-26,14:20,Foreign Currency Purchase,4111.17,Long Beach,CA,Bank Teller,Successful,Family Transfer
+T000972,CS0145,2024-02-09,10:11,Deposit,6637.00,Houston,TX,ATM,Successful,
+T000043,CS0107,2024-05-22,12:13,Deposit,3986.41,San Francisco,CA,Online Banking,Successful,May Salary
+T000010,CS0087,2024-02-17,16:17,Transfer,6470.79,Los Angeles,CA,Online Banking,Successful,Loan Repayment
+T000056,CS0036,2024-03-09,09:10,Bill Payment,827.94,Houston,TX,ATM,Successful,
+T000090,CS0116,2024-05-22,15:06,Withdrawal,2388.80,Los Angeles,CA,Online Banking,Successful,Loan Repayment
+T000003,CS0052,2024-06-03,15:55,Deposit,5541.53,San Francisco,CA,Bank Teller,Successful,
+T000907,CS0170,2024-03-06,17:36,Foreign Currency Purchase,5526.32,Los Angeles,CA,POS,Successful,Loan Repayment
+T000333,CS0011,2024-05-09,11:58,Deposit,4742.76,San Diego,CA,Mobile App,Successful,
+T000432,CS0100,2024-02-03,08:08,Withdrawal,-83.36,New York,NY,POS,Successful,
+T000894,CS0149,2024-03-05,14:24,Deposit,5980.08,Seattle,WA,Online Banking,Successful,
+T000636,CS0154,2024-04-02,15:53,Bill Payment,3010.66,Sacramento,CA,Bank Teller,Successful,Loan Repayment
+T000642,CS0029,2024-02-18,16:18,Foreign Currency Purchase,7471.34,San Francisco,CA,POS,Successful,
+T000585,CS0185,2024-06-16,14:07,Withdrawal,6611.76,San Diego,CA,Online Banking,Successful,
+T000689,CS0083,2024-06-10,17:39,Withdrawal,6050.37,Miami,FL,Online Banking,Successful,
+T000320,CS0103,23/01/2024,14:49,Bill Payment,7024.96,Los Angeles,CA,ATM,Successful,
+T000351,CS0159,2024-03-15,08:59,Bill Payment,7303.42,Dallas,TX,Mobile App,Pending,
+T000874,CS0120,2024-02-01,12:37,Withdrawal,731.55,Seattle,WA,Bank Teller,Successful,
+T000018,CS0008,21/01/2024,17:16,Withdrawal,6863.12,New York,NY,Bank Teller,Successful,
+T000397,CS0067,2024-06-03,12:15,Foreign Currency Purchase,1735.31,New York,NY,ATM,Successful,Loan Repayment
+T000684,CS0077,2024-05-05,11:14,Foreign Currency Purchase,4401.47,Miami,FL,ATM,Successful,
+T000455,CS0129,11/02/2024,15:35,Deposit,7618.62,Long Beach,CA,Online Banking,Successful,
+T000522,CS0073,2024-01-12,11:18,Withdrawal,1316.01,San Francisco,CA,Mobile App,Successful,
+T000526,CS0068,2024-05-31,17:27,Bill Payment,615.31,San Francisco,CA,Bank Teller,Successful,
+T000952,CS0101,2024-04-27,08:24,Withdrawal,905.15,Seattle,WA,Bank Teller,Successful,
+T000631,CS0139,2024-02-28,10:23,Withdrawal,6812.88,Seattle,WA,Mobile App,Successful,Loan Repayment
+T000337,CS0115,2024-06-13,17:41,Bill Payment,6967.98,Dallas,TX,,Successful,June Salary
+T000868,CS0104,2024-05-07,15:23,Bill Payment,698.67,Houston,TX,Bank Teller,Successful,
+T000965,CS0095,2024-03-24,08:02,Transfer,7329.41,Los Angeles,CA,Mobile App,Successful,Online Shopping
+T000713,CS0007,07/04/2024,09:30,Deposit,7778.88,San Francisco,CA,Mobile App,Successful,
+T000431,CS0035,2024-04-11,08:10,Withdrawal,2856.00,San Francisco,CA,Mobile App,Successful,
+T000964,CS0148,2024-04-20,11:12,Bill Payment,43936.48,New York,NY,Bank Teller,Successful,
+T000343,CS0075,2024-01-11,12:23,Deposit,-51.94,Los Angeles,CA,Bank Teller,Successful,Online Shopping
+T000111,CS0071,2024-04-04,09:43,Transfer,4792.00,Los Angeles,CA,POS,Successful,
+T000121,CS0176,2024-02-04,13:48,Withdrawal,4333.38,,,Mobile App,Successful,
+T000170,CS0049,2024-05-07,11:55,Deposit,2683.08,Seattle,WA,Online Banking,Successful,
+T000005,CS0036,2024-06-29,09:01,Deposit,7810.62,Seattle,WA,Bank Teller,Successful,
+T000676,CS0043,2024-01-14,12:28,Bill Payment,7053.19,Miami,FL,Online Banking,Successful,Loan Repayment
+T000683,CS0016,2024-06-07,15:00,Transfer,3883.36,Seattle,WA,Bank Teller,Successful,
+T000095,CS0046,2024-03-01,13:58,Foreign Currency Purchase,6097.11,Seattle,WA,ATM,Pending,March Salary
+T000533,CS0167,2024-01-21,11:36,Foreign Currency Purchase,7882.74,Dallas,TX,POS,Successful,
+T000218,CS0023,2024-01-13,10:43,Deposit,6390.43,Seattle,WA,ATM,Pending,
+T000437,CS0167,2024-03-11,09:08,Foreign Currency Purchase,7028.08,Long Beach,CA,Online Banking,Successful,
+T000071,CS0183,2024-03-23,14:31,Withdrawal,4449.71,Dallas,TX,Online Banking,Successful,
+T000245,CS0111,2024-06-05,13:17,Deposit,6274.55,Dallas,TX,Mobile App,Successful,
+T000835,CS0127,2024-01-10,16:00,Bill Payment,2551.94,Houston,TX,Online Banking,Successful,
+T000365,CS0086,2024-06-06,09:29,Transfer,6860.71,Long Beach,CA,Mobile App,Successful,
+T000903,CS0008,2024-02-19,14:43,Withdrawal,3799.08,New York,NY,Online Banking,Successful,
+T000002,CS0061,2024-04-23,15:14,Foreign Currency Purchase,5038.02,Long Beach,CA,ATM,Successful,
+T000574,CS0154,2024-03-27,08:59,Withdrawal,5445.45,,,POS,Successful,
+T000073,CS0088,2024-06-23,15:01,Transfer,4903.83,New York,NY,Mobile App,Successful,Online Shopping
+T000644,CS0063,2024-02-27,10:00,Deposit,-166.16,Miami,FL,POS,Successful,
+T000020,CS0069,2024-04-25,12:24,Foreign Currency Purchase,1716.76,Houston,TX,Mobile App,Successful,
+T000870,CS0109,12/05/2024,09:51,Deposit,329.30,San Francisco,CA,ATM,Successful,Electricity Bill Payment
+T000085,CS0003,2024-04-04,12:47,Foreign Currency Purchase,5299.42,Long Beach,CA,Mobile App,Pending,
+T000576,CS0078,2024-03-19,11:27,Transfer,5965.01,HOUSTON,TX,Online Banking,Successful,
+T000733,CS0104,2024-02-23,12:15,Deposit,5045.51,New York,NY,Online Banking,Successful,
+T000481,CS0132,2024-04-12,11:43,Deposit,6311.08,Sacramento,CA,ATM,Successful,
+T000503,CS0052,2024-03-05,12:19,Transfer,4953.61,San Diego,CA,ATM,Successful,
+T000925,CS0130,2024-05-26,13:44,Deposit,6095.34,San Diego,CA,POS,Successful,
+T000141,CS0153,2024-01-14,12:31,Foreign Currency Purchase,7600.67,Houston,TX,POS,Successful,Electricity Bill Payment
+T000391,CS0107,2024-06-14,11:54,Deposit,582.61,Long Beach,CA,Mobile App,Successful,Loan Repayment
+T000880,CS0140,2024-04-12,10:10,Transfer,3825.07,San Diego,CA,POS,Successful,
+T000023,CS0087,2024-05-22,11:38,Foreign Currency Purchase,419.84,Los Angeles,CA,POS,Successful,
+T000904,CS0163,19/02/2024,11:20,Foreign Currency Purchase,6703.53,Long Beach,CA,,Successful,
+T000308,CS0189,2024-03-24,08:41,Withdrawal,1463.28,New York,NY,Bank Teller,Successful,
+T000068,CS0191,2024-05-06,09:17,Foreign Currency Purchase,448.79,Miami,FL,Online Banking,Successful,Online Shopping
+T000435,CS0016,2024-05-10,09:17,Deposit,4491.04,Long Beach,CA,,Successful,
+T000501,CS0152,2024-02-01,14:22,Transfer,3043.54,San Diego,CA,Mobile App,Successful,
+T000152,CS0149,2024-04-13,08:35,Deposit,5071.18,Los Angeles,CA,POS,Successful,
+T000598,CS0116,2024-06-28,08:48,Withdrawal,2375.20,Houston,TX,Bank Teller,Successful,
+T000119,CS0148,2024-02-10,09:08,Foreign Currency Purchase,4608.63,Miami,FL,Mobile App,Successful,
+T000958,CS0112,2024-04-04,12:25,Bill Payment,5400.66,Dallas,TX,Mobile App,Successful,Family Transfer
+T000063,CS0166,2024-01-28,11:33,Withdrawal,4580.11,Miami,FL,Mobile App,Successful,
+T000191,CS0197,2024-05-21,14:41,Deposit,717.97,New York,NY,Online Banking,Successful,
+T000219,CS0083,2024-04-04,14:53,Foreign Currency Purchase,1312.21,Sacramento,CA,Mobile App,Successful,
+T000356,CS0181,2024-06-04,14:07,Deposit,5926.75,Long Beach,CA,POS,Successful,
+T000830,CS0041,2024-01-23,13:00,Deposit,1128.36,Sacramento,CA,Online Banking,Successful,January Salary
+T000463,CS0103,2024-04-14,10:28,Deposit,3369.74,Houston,TX,ATM,Successful,
+T000016,CS0089,2024-02-02,17:11,Withdrawal,596.99,San Francisco,CA,Mobile App,Successful,
+T000728,CS0100,2024-03-21,13:48,Transfer,1155.86,San Diego,CA,Online Banking,Successful,
+T000377,CS0098,2024-02-22,14:12,Bill Payment,4850.32,Sacramento,CA,POS,Successful,Loan Repayment
+T000858,CS0132,2024-04-01,14:59,Transfer,436.20,LONG BEACH,CA,Mobile App,Successful,
+T000242,CS0066,2024-01-04,17:47,Withdrawal,1885.34,Sacramento,CA,Mobile App,Successful,Electricity Bill Payment
+T000272,CS0013,2024-02-07,10:39,Withdrawal,1884.91,Los Angeles,CA,Bank Teller,Successful,
+T000424,CS0064,2024-06-22,10:28,Deposit,2963.63,Dallas,TX,Mobile App,Successful,
+T000801,CS0085,2024-02-04,08:43,Deposit,619.65,Sacramento,CA,Mobile App,Successful,
+T000467,CS0077,2024-04-25,12:11,Transfer,3674.40,Sacramento,CA,ATM,Successful,
+T000246,CS0047,2024-03-21,09:00,Bill Payment,4790.27,Houston,TX,,Successful,
+T000986,CS0116,2024-03-13,14:16,Transfer,7060.59,San Diego,CA,POS,Successful,
+T000027,CS0088,2024-05-19,12:39,Bill Payment,5994.41,Sacramento,CA,Bank Teller,Successful,
+T000695,CS0092,2024-03-27,09:31,Bill Payment,6893.48,Dallas,TX,Online Banking,Successful,
+T000578,CS0007,2024-02-26,11:23,Deposit,6557.91,Seattle,WA,Mobile App,Successful,
+T000222,CS0066,2024-01-18,13:49,Transfer,4254.55,Seattle,WA,Mobile App,Successful,
+T000151,CS0115,2024-04-01,09:11,Foreign Currency Purchase,1505.26,San Diego,CA,Online Banking,Successful,
+T000918,CS0195,2024-05-26,09:50,Bill Payment,1266.64,Miami,FL,Online Banking,Successful,
+T000911,CS0153,2024-06-20,15:45,Bill Payment,3174.60,Long Beach,CA,Bank Teller,Successful,
+T000687,CS0037,2024-03-01,11:26,Bill Payment,46457.66,Los Angeles,CA,POS,Successful,
+T000643,CS0091,2024-04-11,12:39,Foreign Currency Purchase,2416.04,Miami,FL,Mobile App,Successful,
+T000290,CS0027,2024-02-13,13:12,Foreign Currency Purchase,2502.42,Dallas,TX,POS,Successful,
+T000134,CS0128,2024-01-02,14:53,Foreign Currency Purchase,1904.70,Seattle,WA,Online Banking,Successful,
+T000286,CS0008,2024-01-24,12:37,Deposit,7824.79,Seattle,WA,Online Banking,Successful,
+T000050,CS0077,2024-06-24,08:05,Bill Payment,604.53,New York,NY,ATM,Successful,
+T000444,CS0049,2024-05-25,12:01,Deposit,4234.66,Seattle,WA,ATM,Successful,
+T000647,CS0044,2024-01-06,08:57,Deposit,686.80,Houston,TX,POS,Pending,
+T000405,CS0009,2024-02-02,16:55,Bill Payment,1244.09,Miami,FL,Mobile App,Successful,
+T000752,CS0022,2024-01-11,11:50,Withdrawal,5267.20,San Francisco,CA,POS,Successful,
+T000974,CS0057,2024-04-08,16:50,Deposit,7733.96,Miami,FL,Bank Teller,Pending,
+T000838,CS0084,2024-02-17,15:11,Deposit,1847.30,Dallas,TX,Mobile App,Successful,
+T000539,CS0151,2024-03-12,12:31,Deposit,5641.22,Seattle,WA,Bank Teller,Successful,
+T000715,CS0126,2024-02-14,10:02,Deposit,7376.54,,,ATM,Successful,
+T000999,CS0099,2024-04-02,15:09,Bill Payment,690.15,Los Angeles,CA,POS,Successful,
+T000053,CS0153,2024-04-11,12:50,Bill Payment,4033.12,Dallas,TX,ATM,Successful,Electricity Bill Payment
+T000207,CS0157,2024-06-09,17:09,Bill Payment,3537.67,Miami,FL,Mobile App,Successful,
+T000366,CS0053,2024-04-12,13:00,Transfer,1531.03,,,Bank Teller,Successful,
+T000793,CS0081,2024-04-07,16:41,Deposit,915.11,San Diego,CA,POS,Successful,Online Shopping
+T000815,CS0015,2024-04-14,16:30,Withdrawal,4487.06,New York,NY,Mobile App,Successful,
+T000795,CS0104,2024-04-06,10:51,Deposit,3970.19,New York,NY,POS,Successful,Electricity Bill Payment
+T000755,CS0124,2024-04-21,16:46,Foreign Currency Purchase,5083.25,,,Bank Teller,Successful,Loan Repayment
+T000109,CS0078,2024-03-20,09:55,Withdrawal,4759.86,Houston,TX,Online Banking,Successful,
+T000400,CS0048,2024-02-21,11:16,Bill Payment,1174.48,Los Angeles,CA,Online Banking,Successful,
+T000025,CS0177,10/06/2024,17:36,Withdrawal,1832.86,San Diego,CA,ATM,Pending,
+T000560,CS0027,2024-02-25,09:08,Foreign Currency Purchase,3547.07,Seattle,WA,Bank Teller,Successful,
+T000940,CS0174,2024-01-12,04:34,Foreign Currency Purchase,2610.93,New York,NY,Online Banking,Successful,Online Shopping
+T000519,CS0196,2024-01-10,14:38,Foreign Currency Purchase,5142.77,Los Angeles,CA,Online Banking,Successful,
+T000580,CS0004,2024-02-11,14:43,Bill Payment,76162.47,Dallas,TX,ATM,Successful,
+T000008,CS0086,04/02/2024,10:53,Bill Payment,1959.20,Los Angeles,CA,,Successful,
+T000535,CS0155,2024-02-28,17:52,Withdrawal,4378.76,Seattle,WA,Bank Teller,Successful,Loan Repayment
+T000213,CS0102,2024-03-18,10:27,Deposit,5552.92,Los Angeles,CA,Online Banking,Successful,
+T000771,CS0011,2024-03-20,13:17,Transfer,6318.87,New York,NY,ATM,Successful,
+T000448,CS0058,2024-01-27,09:39,Deposit,912.58,New York,NY,POS,Successful,
+T000517,CS0075,2024-03-05,10:18,Transfer,5561.40,Seattle,WA,Online Banking,Successful,
+T000135,CS0156,2024-06-26,13:18,Bill Payment,6471.56,San Diego,CA,Bank Teller,Successful,
+T000243,CS0127,2024-04-15,15:46,Withdrawal,3707.22,New York,NY,Online Banking,Successful,
+T000724,CS0088,2024-05-16,12:40,Deposit,6384.68,San Diego,CA,Bank Teller,Successful,
+T000488,CS0020,2024-03-08,14:17,Withdrawal,1289.43,Los Angeles,CA,POS,Successful,March Salary
+T000478,CS0054,2024-04-10,14:04,Bill Payment,7382.22,Dallas,TX,ATM,Pending,April Salary
+T000716,CS0198,06/04/2024,13:55,Foreign Currency Purchase,4776.57,San Francisco,CA,POS,Successful,April Salary
+T000283,CS0135,2024-05-16,09:26,Bill Payment,1411.09,New York,NY,Bank Teller,Successful,
+T000851,CS0161,2024-03-09,17:02,Deposit,7193.75,Miami,FL,Mobile App,Successful,
+T000342,CS0033,2024-05-04,16:55,Foreign Currency Purchase,5084.62,New York,NY,Bank Teller,Successful,
+T000797,CS0136,2024-01-02,10:35,Bill Payment,5538.89,Long Beach,CA,POS,Successful,Loan Repayment
+T000248,CS0071,2024-04-19,13:16,Withdrawal,671.88,Dallas,TX,Bank Teller,Successful,
+T000169,CS0059,2024-03-21,16:00,Deposit,7235.78,Houston,TX,ATM,Successful,
+T000657,CS0147,2024-05-18,08:34,Transfer,2023.20,Houston,TX,ATM,Successful,
+T000341,CS0034,2024-05-01,16:25,Foreign Currency Purchase,2833.39,Seattle,WA,ATM,Successful,May Salary
+T000796,CS0062,2024-04-15,15:39,Deposit,-180.44,Los Angeles,CA,Online Banking,Successful,
+T000791,CS0179,2024-06-11,15:04,Bill Payment,7923.43,Houston,TX,,Successful,
+T000001,CS0076,2024-01-26,16:02,Deposit,6414.88,Dallas,TX,POS,Successful,
+T000637,CS0063,2024-05-29,12:06,Bill Payment,4037.36,Seattle,WA,ATM,Successful,Family Transfer
+T000673,CS0161,2024-04-30,11:07,Withdrawal,424.82,,,ATM,Successful,
+T000672,CS0055,2024-03-19,13:37,Bill Payment,3113.07,Sacramento,CA,Mobile App,Successful,
+T000546,CS0057,2024-01-29,12:26,Bill Payment,1245.60,Los Angeles,CA,Online Banking,Successful,
+T000593,CS0043,2024-05-25,13:01,Foreign Currency Purchase,5929.67,San Diego,CA,Mobile App,Successful,
+T000054,CS0098,2024-06-11,13:06,Transfer,46479.97,Miami,FL,Mobile App,Successful,Family Transfer
+T000945,CS0061,2024-05-02,17:54,Withdrawal,6537.40,Los Angeles,CA,Mobile App,Successful,Family Transfer
+T000866,CS0007,2024-02-06,14:07,Deposit,5988.42,Miami,FL,POS,Successful,
+T000130,CS0013,2024-05-09,14:52,Withdrawal,6154.92,Miami,FL,Bank Teller,Successful,
+T000441,CS0012,2024-05-16,10:56,Deposit,555.19,Long Beach,CA,,Successful,May Salary
+T000139,CS0004,2024-03-05,15:53,Withdrawal,6955.90,Houston,TX,POS,Successful,
+T000092,CS0115,08/02/2024,11:41,Deposit,5145.56,New York,NY,ATM,Successful,
+T000279,CS0040,2024-03-08,15:07,Deposit,7387.66,LONG BEACH,CA,ATM,Successful,
+T000621,CS0080,2024-01-17,12:14,Transfer,5063.21,New York,NY,Bank Teller,Failed,
+T000032,CS0035,2024-05-09,09:21,Withdrawal,7717.89,LOS ANGELES,CA,Bank Teller,Successful,
+T000309,CS0167,2024-02-03,13:28,Bill Payment,1864.72,Seattle,WA,Mobile App,Successful,
+T000490,CS0016,24/02/2024,14:12,Bill Payment,6342.69,San Diego,CA,Bank Teller,Successful,Online Shopping
+T000882,CS0128,2024-06-21,10:38,Bill Payment,4977.28,Dallas,TX,ATM,Pending,
+T000836,CS0085,2024-06-24,09:10,Deposit,3680.98,Houston,TX,POS,Successful,
+T000666,CS0019,2024-01-06,17:41,Bill Payment,4830.31,Long Beach,CA,Bank Teller,Successful,
+T000877,CS0172,2024-05-31,09:39,Bill Payment,2837.90,Los Angeles,CA,,Successful,
+T000457,CS0086,2024-01-08,09:04,Withdrawal,3321.15,Long Beach,CA,Online Banking,Successful,
+T000072,CS0125,2024-03-24,09:46,Bill Payment,682.01,San Diego,CA,Mobile App,Successful,Loan Repayment
+T000452,CS0005,2024-04-02,09:03,Deposit,1498.25,Sacramento,CA,POS,Successful,Electricity Bill Payment
+T000084,CS0107,2024-03-22,13:07,Foreign Currency Purchase,2398.43,San Diego,CA,Online Banking,Successful,Loan Repayment
+T000017,CS0021,2024-03-05,12:08,Deposit,6884.55,Los Angeles,CA,Mobile App,Successful,
+T000061,CS0111,28/01/2024,16:47,Foreign Currency Purchase,2375.31,Miami,FL,POS,Successful,
+T000088,CS0189,2024-03-24,09:12,Withdrawal,1670.71,San Francisco,CA,ATM,Successful,
+T000619,CS0007,2024-04-23,11:24,Transfer,2209.96,Dallas,TX,Mobile App,Successful,
+T000477,CS0198,2024-03-07,10:40,Transfer,1112.46,San Francisco,CA,Online Banking,Successful,
+T000651,CS0052,2024-02-28,09:21,Bill Payment,221.05,,,Bank Teller,Failed,
+T000600,CS0104,2024-05-02,13:41,Withdrawal,5621.29,Houston,TX,Mobile App,Successful,
+T000887,CS0019,2024-02-24,11:22,Foreign Currency Purchase,2198.57,Dallas,TX,ATM,Successful,
+T000328,CS0075,2024-01-10,17:46,Foreign Currency Purchase,5240.80,Long Beach,CA,ATM,Successful,
+T000340,CS0077,2024-03-13,17:43,Withdrawal,2660.94,San Francisco,CA,Bank Teller,Successful,Loan Repayment
+T000605,CS0200,2024-06-13,17:48,Bill Payment,4373.94,Seattle,WA,Bank Teller,Successful,
+T000926,CS0121,2024-01-30,17:50,Foreign Currency Purchase,2172.94,Sacramento,CA,,Successful,
+T000996,CS0157,2024-06-05,11:57,Transfer,2263.40,New York,NY,Mobile App,Successful,
+T000653,CS0181,2024-02-15,15:01,Foreign Currency Purchase,1293.53,Sacramento,CA,Mobile App,Successful,February Salary
+T000844,CS0110,2024-04-16,17:32,Bill Payment,4750.10,Sacramento,CA,ATM,Successful,
+T000704,CS0120,2024-04-15,08:42,Transfer,7624.51,Sacramento,CA,,Successful,
+T000136,CS0075,2024-06-24,10:32,Foreign Currency Purchase,1241.15,Houston,TX,ATM,Successful,
+T000015,CS0007,2024-04-02,16:08,Foreign Currency Purchase,4277.21,Miami,FL,POS,Successful,
+T000617,CS0058,2024-05-29,15:41,Withdrawal,3809.98,Seattle,WA,Mobile App,Successful,Electricity Bill Payment
+T000300,CS0120,2024-03-09,17:54,Bill Payment,644.97,San Diego,CA,Mobile App,Successful,
+T000786,CS0058,2024-06-07,11:23,Deposit,7388.45,San Francisco,CA,,Successful,
+T000150,CS0169,2024-03-19,17:23,Deposit,3365.12,Long Beach,CA,ATM,Successful,
+T000782,CS0144,2024-01-05,10:14,Bill Payment,4429.68,San Diego,CA,POS,Successful,Online Shopping
+T000055,CS0091,2024-05-21,13:55,Bill Payment,55546.01,Dallas,TX,POS,Successful,
+T000274,CS0166,2024-06-29,17:42,Withdrawal,4749.07,Houston,TX,Online Banking,Successful,
+T000414,CS0045,2024-06-16,09:49,Bill Payment,2957.11,Miami,FL,Online Banking,Successful,
+T000872,CS0115,2024-04-19,15:01,Withdrawal,-70.76,Long Beach,CA,ATM,Successful,Online Shopping
+T000298,CS0055,2024-03-14,17:25,Withdrawal,7708.32,Seattle,WA,Online Banking,Successful,Online Shopping
+T000376,CS0058,2024-04-17,16:19,Deposit,347.84,Los Angeles,CA,Bank Teller,Successful,
+T000205,CS0098,2024-05-10,13:31,Foreign Currency Purchase,5377.70,Miami,FL,Online Banking,Successful,Online Shopping
+T000106,CS0021,2024-06-23,10:53,Foreign Currency Purchase,721.54,San Francisco,CA,Bank Teller,Failed,
+T000693,CS0117,2024-03-13,08:07,Transfer,3962.20,Los Angeles,CA,,Successful,
+T000323,CS0132,2024-01-28,15:42,Foreign Currency Purchase,6289.49,  San Francisco  ,CA,ATM,Successful,
+T000802,CS0182,2024-02-01,10:51,Transfer,4884.78,San Diego,CA,Online Banking,Successful,
+T000487,CS0008,27/02/2024,09:20,Bill Payment,7777.05,Houston,TX,Online Banking,Successful,Online Shopping
+T000748,CS0131,2024-03-17,14:03,Foreign Currency Purchase,1145.50,Los Angeles,CA,Mobile App,Successful,
+T000954,CS0023,2024-03-16,14:42,Withdrawal,7030.13,San Diego,CA,Mobile App,Successful,Loan Repayment
+T000125,CS0020,2024-01-26,15:18,Deposit,1877.85,New York,NY,Bank Teller,Successful,Electricity Bill Payment
+T000237,CS0099,2024-04-02,10:08,Transfer,-167.31,Dallas,TX,Mobile App,Successful,
+T000504,CS0092,2024-04-29,14:29,Transfer,-145.24,San Francisco,CA,Bank Teller,Successful,
+T000058,CS0163,2024-05-05,13:24,Deposit,1224.86,Seattle,WA,Mobile App,Successful,
+T000537,CS0136,2024-04-09,14:44,Foreign Currency Purchase,3618.45,Houston,TX,Online Banking,Successful,
+T000434,CS0163,2024-02-08,08:17,Withdrawal,6621.27,Long Beach,CA,ATM,Successful,
+T000259,CS0161,2024-06-17,09:50,Withdrawal,5095.97,Miami,FL,Online Banking,Successful,
+T000618,CS0139,2024-03-30,13:59,Withdrawal,1755.30,,,Mobile App,Successful,Loan Repayment
+T000312,CS0049,2024-04-17,08:18,Deposit,2668.29,Houston,TX,,Successful,
+T000411,CS0141,2024-04-10,13:48,Bill Payment,3041.12,Sacramento,CA,POS,Successful,
+T000794,CS0129,2024-06-08,15:02,Foreign Currency Purchase,-20.39,New York,NY,ATM,Successful,
+T000966,CS0059,2024-05-26,11:48,Bill Payment,934.49,Miami,FL,Mobile App,Successful,
+T000039,CS0194,2024-01-06,16:27,Foreign Currency Purchase,4947.93,Houston,TX,,Successful,
+T000528,CS0168,04/06/2024,13:53,Deposit,187.40,MIAMI,FL,Bank Teller,Successful,
+T000929,CS0036,18/05/2024,15:52,Bill Payment,4226.89,Houston,TX,Online Banking,Successful,
+T000853,CS0190,2024-04-15,14:51,Deposit,6877.79,Sacramento,CA,Mobile App,Successful,
+T000841,CS0054,2024-04-10,15:06,Deposit,2327.68,Los Angeles,CA,ATM,Successful,
+T000436,CS0156,2024-01-26,15:23,Deposit,148.69,San Diego,CA,Bank Teller,Successful,
+T000842,CS0082,12/01/2024,10:44,Transfer,937.63,New York,NY,ATM,Successful,
+T000485,CS0152,2024-04-08,08:41,Foreign Currency Purchase,3055.35,,,POS,Successful,Loan Repayment
+T000951,CS0071,2024-01-18,10:36,Transfer,1274.55,Dallas,TX,Bank Teller,Successful,
+T000287,CS0044,17/05/2024,11:58,Foreign Currency Purchase,7498.14,Seattle,WA,Online Banking,Successful,
+T000649,CS0002,2024-06-05,17:07,Transfer,7844.40,Los Angeles,CA,POS,Successful,
+T000255,CS0152,2024-01-17,15:38,Foreign Currency Purchase,4578.41,Houston,TX,ATM,Successful,
+T000349,CS0153,2024-05-30,16:24,Transfer,5941.09,,,Mobile App,Successful,May Salary
+T000707,CS0036,2024-03-26,15:48,Foreign Currency Purchase,461.09,Houston,TX,Mobile App,Successful,
+T000765,CS0017,2024-02-11,16:12,Bill Payment,3774.94,New York,NY,ATM,Successful,Loan Repayment
+T000235,CS0082,2024-03-17,12:58,Bill Payment,960.72,SEATTLE,WA,ATM,Successful,
+T000305,CS0122,2024-06-23,10:23,Bill Payment,228.28,Seattle,WA,Online Banking,Successful,
+T000646,CS0025,2024-05-09,09:51,Foreign Currency Purchase,7541.22,San Diego,CA,Bank Teller,Successful,
+T000284,CS0045,2024-06-30,09:14,Withdrawal,2434.82,Sacramento,CA,Online Banking,Failed,
+T000632,CS0076,2024-04-09,15:29,Deposit,5.80,San Francisco,CA,Bank Teller,Successful,
+T000288,CS0029,2024-03-21,10:31,Deposit,438.03,San Francisco,CA,Bank Teller,Successful,
+T000012,CS0113,2024-01-09,13:23,Bill Payment,1649.53,Miami,FL,Online Banking,Successful,
+T000249,CS0157,2024-04-10,10:34,Bill Payment,4743.45,Sacramento,CA,POS,Pending,
+T000203,CS0029,2024-03-19,11:47,Foreign Currency Purchase,2779.32,San Diego,CA,Mobile App,Successful,
+T000811,CS0088,2024-03-17,16:47,Foreign Currency Purchase,2511.84,Houston,TX,Online Banking,Successful,Online Shopping
+T000294,CS0196,2024-01-29,16:43,Foreign Currency Purchase,1680.38,San Diego,CA,POS,Successful,
+T000661,CS0030,2024-02-10,10:34,Deposit,7313.17,Dallas,TX,POS,Successful,
+T000975,CS0146,2024-01-19,09:23,Transfer,775.32,San Francisco,CA,Bank Teller,Successful,
+T000033,CS0110,2024-05-11,09:11,Withdrawal,75.34,Sacramento,CA,Bank Teller,Failed,
+T000773,CS0187,2024-02-18,14:13,Foreign Currency Purchase,5669.01,Sacramento,CA,POS,Successful,
+T000303,CS0172,2024-06-17,10:15,Transfer,1297.39,San Diego,CA,POS,Successful,
+T000217,CS0114,2024-01-21,02:17,Foreign Currency Purchase,2231.49,New York,NY,,Successful,
+T000211,CS0053,2024-01-17,15:55,Foreign Currency Purchase,4914.85,Long Beach,CA,POS,Successful,
+T000813,CS0097,2024-06-17,17:48,Foreign Currency Purchase,4900.43,San Francisco,CA,POS,Successful,June Salary
+T000016,CS0089,2024-02-02,17:11,Withdrawal,596.99,San Francisco,CA,Mobile App,Successful,
+T000839,CS0130,2024-01-28,13:01,Bill Payment,6000.83,HOUSTON,TX,ATM,Failed,
+T000244,CS0137,2024-02-29,15:16,Withdrawal,3102.88,Miami,FL,POS,Successful,
+T000725,CS0133,2024-06-22,14:42,Withdrawal,1497.48,Sacramento,CA,POS,Successful,Online Shopping
+T000850,CS0041,2024-02-22,08:34,Withdrawal,7584.41,San Francisco,CA,Mobile App,Successful,
+T000228,CS0004,2024-06-08,16:22,Foreign Currency Purchase,7564.94,Sacramento,CA,Bank Teller,Successful,
+T000024,CS0042,2024-04-10,12:37,Deposit,5261.69,Seattle,WA,Bank Teller,Successful,
+T000140,CS0020,2024-02-17,09:24,Transfer,1398.58,Los Angeles,CA,Bank Teller,Pending,
+T000980,CS0164,2024-03-26,08:10,Transfer,254.53,Houston,TX,Bank Teller,Successful,
+T000744,CS0089,2024-06-08,16:37,Transfer,4655.68,San Diego,CA,POS,Successful,
+T000010,CS0087,2024-02-17,16:17,Transfer,6470.79,Los Angeles,CA,Online Banking,Successful,Loan Repayment
+T000714,CS0116,2024-02-25,10:37,Transfer,5392.96,Los Angeles,CA,ATM,Successful,February Salary
+T000810,CS0028,2024-05-04,16:41,Withdrawal,2834.35,Sacramento,CA,Mobile App,Successful,
+T000789,CS0030,2024-06-26,16:54,Transfer,6977.62,Seattle,WA,Online Banking,Successful,
+T000963,CS0069,2024-06-23,08:07,Bill Payment,6960.97,New York,NY,Bank Teller,Successful,
+T000352,CS0145,2024-01-18,09:53,Withdrawal,4640.16,Long Beach,CA,Bank Teller,Successful,
+T000167,CS0089,2024-03-11,15:59,Bill Payment,4373.57,San Diego,CA,Bank Teller,Successful,
+T000924,CS0012,2024-04-02,15:03,Foreign Currency Purchase,4966.72,San Francisco,CA,,Successful,
+T000316,CS0169,2024-06-11,10:03,Withdrawal,1758.16,Miami,FL,ATM,Successful,
+T000792,CS0186,2024-01-08,17:05,Transfer,1057.07,Miami,FL,Bank Teller,Successful,Online Shopping
+T000889,CS0146,2024-04-16,15:57,Transfer,2779.68,Seattle,WA,Online Banking,Successful,
+T000332,CS0091,2024-01-12,10:54,Foreign Currency Purchase,543.40,Miami,FL,Online Banking,Successful,January Salary
+T000142,CS0055,2024-06-18,11:48,Foreign Currency Purchase,6973.81,New York,NY,Mobile App,Successful,
+T000772,CS0064,2024-01-21,17:44,Transfer,-77.29,Los Angeles,CA,POS,Successful,
+T000363,CS0159,2024-04-23,08:03,Withdrawal,6999.63,Houston,TX,Mobile App,Successful,April Salary
+T000865,CS0128,2024-01-05,15:07,Withdrawal,3856.91,San Diego,CA,Bank Teller,Successful,Electricity Bill Payment
+T000394,CS0196,2024-04-07,12:38,Foreign Currency Purchase,2764.65,Dallas,TX,ATM,Successful,Electricity Bill Payment
+T000017,CS0021,2024-03-05,12:08,Deposit,6884.55,Los Angeles,CA,Mobile App,Successful,
+T000847,CS0009,2024-05-13,16:47,Withdrawal,3055.32,San Diego,CA,POS,Successful,
+T000950,CS0154,2024-01-23,09:30,Deposit,1710.55,,,Online Banking,Successful,
+T000401,CS0026,2024-01-03,08:42,Foreign Currency Purchase,2268.33,San Diego,CA,POS,Successful,
+T000843,CS0016,2024-06-03,15:00,Deposit,5523.78,San Diego,CA,ATM,Successful,
+T000890,CS0142,2024-02-07,12:26,Foreign Currency Purchase,2433.75,Houston,TX,ATM,Successful,
+T000983,CS0029,2024-06-11,17:44,Bill Payment,7461.52,Houston,TX,Mobile App,Successful,
+T000731,CS0028,2024-01-01,17:55,Foreign Currency Purchase,2495.02,San Francisco,CA,ATM,Successful,
+T000359,CS0007,2024-02-27,09:58,Withdrawal,676.78,SAN FRANCISCO,CA,Online Banking,Successful,Electricity Bill Payment
+T000307,CS0197,2024-06-13,09:52,Bill Payment,3574.58,Dallas,TX,Mobile App,Successful,
+T000253,CS0126,2024-04-09,12:31,Foreign Currency Purchase,178.29,New York,NY,Online Banking,Successful,
+T000430,CS0065,2024-02-27,13:27,Withdrawal,4711.13,Miami,FL,,Successful,
+T000991,CS0013,2024-02-22,14:10,Withdrawal,3330.89,,,Mobile App,Successful,
+T000665,CS0005,2024-06-07,13:23,Transfer,2510.93,New York,NY,ATM,Successful,
+T000516,CS0159,2024-05-23,15:27,Bill Payment,1367.72,San Diego,CA,Mobile App,Pending,
+T000472,CS0106,2024-01-27,16:06,Bill Payment,7171.48,Sacramento,CA,ATM,Successful,
+T000840,CS0160,2024-01-31,17:04,Transfer,1771.69,New York,NY,Bank Teller,Pending,
+T000852,CS0031,2024-06-14,11:12,Bill Payment,6063.11,Seattle,WA,Online Banking,Successful,
+T000456,CS0057,2024-04-10,16:38,Transfer,3364.85,Dallas,TX,Bank Teller,Successful,
+T000479,CS0162,2024-06-04,13:22,Bill Payment,55.84,,,Online Banking,Pending,
+T000131,CS0143,20/05/2024,17:39,Deposit,7030.67,Miami,FL,Online Banking,Successful,
+T000589,CS0120,2024-01-08,17:22,Foreign Currency Purchase,253.35,Sacramento,CA,Mobile App,Successful,Loan Repayment
+T000914,CS0109,2024-03-09,14:58,Deposit,971.55,  Long Beach  ,CA,ATM,Successful,
+T000273,CS0171,2024-03-22,15:34,Withdrawal,269.63,Dallas,TX,ATM,Successful,
+T000103,CS0164,2024-03-15,09:19,Bill Payment,2847.46,San Francisco,CA,Bank Teller,Successful,
+T000536,CS0162,2024-02-20,08:10,Transfer,7640.40,,,Online Banking,Successful,
+T000015,CS0007,2024-04-02,16:08,Foreign Currency Purchase,4277.21,Miami,FL,POS,Successful,
+T000007,CS0140,2024-05-09,08:24,Bill Payment,4010.30,Sacramento,CA,Online Banking,Successful,
+T000172,CS0101,2024-06-24,09:44,Foreign Currency Purchase,128.92,Long Beach,CA,Bank Teller,Successful,
+T000380,CS0135,2024-03-25,15:29,Foreign Currency Purchase,6941.58,Miami,FL,Bank Teller,Successful,March Salary
+T000659,CS0085,2024-02-15,13:58,Bill Payment,2645.26,Seattle,WA,ATM,Successful,
+T000784,CS0139,2024-02-12,08:59,Bill Payment,4423.77,Houston,TX,Mobile App,Successful,
+T000098,CS0045,2024-04-06,10:11,Transfer,4206.79,Seattle,WA,POS,Successful,
+T000610,CS0054,2024-06-18,13:01,Deposit,5994.21,San Diego,CA,POS,Successful,
+T000969,CS0009,2024-04-30,16:29,Transfer,5347.45,San Francisco,CA,Mobile App,Successful,April Salary
+T000494,CS0180,2024-04-13,12:31,Withdrawal,6840.65,Sacramento,CA,Online Banking,Successful,
+T000416,CS0101,2024-05-22,16:31,Transfer,7665.82,San Francisco,CA,Online Banking,Successful,
+T000663,CS0011,2024-06-18,11:49,Withdrawal,154.59,Los Angeles,CA,Mobile App,Successful,Online Shopping
+T000334,CS0107,2024-01-02,13:18,Foreign Currency Purchase,7681.40,Dallas,TX,Mobile App,Successful,
+T000489,CS0062,2024-05-27,12:20,Bill Payment,3182.79,San Francisco,CA,Mobile App,Successful,
+T000542,CS0033,2024-04-26,09:28,Bill Payment,1471.07,Sacramento,CA,Bank Teller,Successful,Online Shopping
+T000065,CS0164,2024-03-21,17:07,Deposit,1854.50,Sacramento,CA,Mobile App,Successful,Loan Repayment
+T000473,CS0119,2024-04-15,14:00,Deposit,2875.43,,,ATM,Successful,Online Shopping
+T000192,CS0169,2024-05-05,12:03,Deposit,142.51,Long Beach,CA,Online Banking,Successful,
+T000856,CS0135,2024-05-07,13:08,Foreign Currency Purchase,5574.13,Long Beach,CA,Online Banking,Successful,Electricity Bill Payment
+T000780,CS0136,2024-02-16,08:09,Transfer,5949.16,  Dallas  ,TX,Mobile App,Successful,
+T000916,CS0004,2024-05-15,16:33,Foreign Currency Purchase,7326.30,Miami,FL,Online Banking,Successful,Loan Repayment
+T000554,CS0152,2024-03-04,15:33,Foreign Currency Purchase,5300.03,Sacramento,CA,,Successful,
+T000102,CS0185,2024-05-18,11:06,Transfer,5273.52,  Los Angeles  ,CA,Online Banking,Successful,Electricity Bill Payment
+T000157,CS0006,03/03/2024,10:08,Foreign Currency Purchase,602.35,Los Angeles,CA,ATM,Pending,
+T000232,CS0137,2024-04-28,17:15,Foreign Currency Purchase,711.31,Houston,TX,ATM,Successful,
+T000206,CS0176,2024-03-31,16:17,Transfer,318.39,San Diego,CA,Bank Teller,Successful,
+T000778,CS0058,2024-04-25,15:24,Deposit,1435.30,New York,NY,ATM,Successful,Online Shopping
+T000604,CS0138,2024-01-14,11:30,Transfer,1074.41,San Diego,CA,Bank Teller,Successful,
+T000159,CS0153,2024-05-31,10:06,Transfer,5417.52,Dallas,TX,Mobile App,Pending,
+T000892,CS0035,2024-06-02,15:23,Withdrawal,7462.00,New York,NY,Online Banking,Successful,
+T000947,CS0072,2024-06-16,16:47,Transfer,3866.41,Seattle,WA,Online Banking,Successful,
+T000737,CS0018,2024-01-26,16:07,Bill Payment,1923.18,Los Angeles,CA,Online Banking,Successful,
+T000112,CS0073,2024-01-08,17:49,Withdrawal,7278.70,Long Beach,CA,Online Banking,Successful,Electricity Bill Payment
+T000698,CS0138,2024-01-02,12:17,Foreign Currency Purchase,2166.51,Seattle,WA,Bank Teller,Successful,
+T000566,CS0040,2024-06-29,10:05,Bill Payment,4762.74,New York,NY,Bank Teller,Failed,
+T000445,CS0187,2024-01-04,08:07,Transfer,471.66,Los Angeles,CA,Mobile App,Failed,
+T000254,CS0138,2024-02-08,09:02,Withdrawal,-19.37,Long Beach,CA,Mobile App,Successful,
+T000108,CS0147,2024-06-04,14:09,Foreign Currency Purchase,418.42,Dallas,TX,Mobile App,Successful,
+T000962,CS0092,2024-02-12,13:46,Foreign Currency Purchase,5982.54,Sacramento,CA,Bank Teller,Successful,
+T000622,CS0036,2024-06-26,17:51,Withdrawal,3993.14,Seattle,WA,Mobile App,Successful,
+T000915,CS0198,2024-06-07,08:23,Foreign Currency Purchase,5888.63,Long Beach,CA,POS,Successful,
+T000413,CS0174,2024-02-13,15:11,Transfer,3636.46,Seattle,WA,ATM,Successful,
+T000855,CS0199,2024-05-07,10:57,Bill Payment,6254.03,MIAMI,FL,ATM,Successful,
+T000117,CS0079,2024-04-17,12:37,Deposit,578.35,Seattle,WA,ATM,Successful,
+T000648,CS0111,2024-06-29,14:13,Bill Payment,3273.27,Houston,TX,POS,Successful,
+T000518,CS0168,08/01/2024,11:21,Transfer,7881.90,Houston,TX,Online Banking,Successful,
+T000775,CS0191,2024-01-12,10:13,Deposit,7001.22,Long Beach,CA,Online Banking,Successful,
+T000418,CS0076,2024-06-17,15:44,Deposit,3782.83,Seattle,WA,Online Banking,Pending,Electricity Bill Payment
+T000496,CS0122,29/05/2024,15:07,Transfer,3122.92,Long Beach,CA,Mobile App,Successful,
+T000220,CS0023,2024-05-03,12:27,Foreign Currency Purchase,6177.55,Seattle,WA,POS,Successful,
+T000209,CS0106,2024-04-15,12:09,Withdrawal,6573.10,Seattle,WA,Mobile App,Pending,Loan Repayment
+T000395,CS0002,2024-01-04,13:31,Bill Payment,7971.25,Houston,TX,POS,Successful,
+T000514,CS0179,2024-04-25,17:35,Withdrawal,7291.09,Sacramento,CA,ATM,Successful,
+T000212,CS0153,2024-05-17,08:33,Transfer,457.44,Long Beach,CA,Online Banking,Successful,
+T000745,CS0183,2024-04-22,10:09,Withdrawal,4236.83,Long Beach,CA,Mobile App,Successful,April Salary
+T000734,CS0126,2024-04-21,09:27,Deposit,2792.22,Miami,FL,POS,Successful,
+T000233,CS0170,2024-06-20,17:53,Bill Payment,3495.72,San Diego,CA,Bank Teller,Successful,
+T000250,CS0168,12/06/2024,14:17,Withdrawal,6172.15,New York,NY,ATM,Successful,Electricity Bill Payment
+T000020,CS0069,2024-04-25,12:24,Foreign Currency Purchase,1716.76,Houston,TX,Mobile App,Successful,
+T000469,CS0173,2024-04-14,15:53,Withdrawal,6212.28,San Francisco,CA,Mobile App,Successful,
+T000694,CS0195,2024-01-09,17:02,Foreign Currency Purchase,1417.91,Miami,FL,Mobile App,Successful,
+T000660,CS0168,2024-03-10,14:24,Deposit,5244.18,Sacramento,CA,ATM,Successful,Family Transfer
+T000547,CS0126,2024-06-02,12:17,Foreign Currency Purchase,4393.67,New York,NY,Bank Teller,Successful,Loan Repayment
+T000408,CS0033,2024-03-21,08:19,Transfer,4169.68,Dallas,TX,Mobile App,Successful,
+T000462,CS0044,2024-03-16,13:22,Transfer,4949.17,Sacramento,CA,ATM,Successful,Online Shopping
+T000062,CS0022,2024-01-30,13:19,Deposit,5187.38,Houston,TX,ATM,Successful,
+T000721,CS0068,2024-04-14,13:49,Bill Payment,4014.38,Dallas,TX,Mobile App,Successful,
+T000579,CS0168,2024-02-16,14:43,Bill Payment,4530.37,Los Angeles,CA,Online Banking,Successful,
+T000176,CS0045,2024-03-13,15:49,Bill Payment,3078.52,Miami,FL,Mobile App,Successful,
+T000757,CS0024,2024-05-04,08:56,Withdrawal,2985.52,Long Beach,CA,Online Banking,Successful,Loan Repayment
+T000905,CS0132,2024-01-18,15:32,Deposit,4565.24,Houston,TX,Bank Teller,Successful,
+T000019,CS0117,2024-01-19,14:30,Bill Payment,3358.33,Houston,TX,ATM,Successful,
+T000984,CS0110,2024-03-17,13:39,Deposit,6010.56,Seattle,WA,Bank Teller,Successful,
+T000934,CS0013,2024-03-31,13:41,Transfer,708.12,NEW YORK,NY,POS,Successful,
+T000564,CS0003,2024-02-20,08:37,Deposit,2726.73,San Diego,CA,Online Banking,Successful,
+T000241,CS0145,2024-03-07,10:36,Transfer,7919.56,SEATTLE,WA,Mobile App,Successful,
+T000543,CS0071,2024-04-26,09:45,Deposit,1080.45,San Diego,CA,Online Banking,Successful,
+T000726,CS0164,2024-03-04,13:11,Bill Payment,7701.17,Sacramento,CA,Bank Teller,Successful,
+T000277,CS0107,2024-04-23,14:46,Bill Payment,926.26,Los Angeles,CA,POS,Successful,Loan Repayment
+T000703,CS0122,14/02/2024,11:29,Foreign Currency Purchase,244.22,Seattle,WA,Mobile App,Successful,
+T000747,CS0096,2024-04-30,16:35,Deposit,1672.72,Seattle,WA,POS,Successful,
+T000048,CS0003,2024-02-25,17:40,Foreign Currency Purchase,170.92,New York,NY,Online Banking,Failed,
+T000330,CS0120,2024-02-03,14:26,Deposit,1741.74,Seattle,WA,Online Banking,Successful,Loan Repayment
+T000004,CS0116,2024-03-30,14:32,Deposit,4027.59,LONG BEACH,CA,Bank Teller,Successful,
+T000848,CS0057,2024-04-18,15:46,Deposit,70.35,Los Angeles,CA,Mobile App,Successful,
+T000194,CS0143,2024-05-22,17:22,Bill Payment,1119.79,Los Angeles,CA,POS,Successful,
+T000406,CS0008,2024-02-11,14:49,Deposit,5116.26,San Francisco,CA,ATM,Successful,
+T000558,CS0035,2024-02-12,08:20,Bill Payment,62.16,Sacramento,CA,Online Banking,Successful,Online Shopping
+T000199,CS0014,2024-03-19,17:09,Deposit,544.45,Dallas,TX,POS,Successful,Family Transfer
+T000345,CS0171,2024-06-08,14:21,Foreign Currency Purchase,4759.71,Sacramento,CA,Online Banking,Successful,June Salary
+T000932,CS0069,2024-06-27,08:57,Transfer,3370.83,Seattle,WA,Online Banking,Successful,Family Transfer
+T000166,CS0168,2024-01-01,12:49,Bill Payment,6294.99,Long Beach,CA,Online Banking,Successful,
+T000202,CS0160,2024-02-07,11:12,Deposit,923.43,San Francisco,CA,POS,Failed,
+T000357,CS0146,2024-02-28,12:12,Transfer,5724.42,Seattle,WA,,Successful,
+T000006,CS0017,2024-01-29,16:01,Foreign Currency Purchase,3129.51,DALLAS,TX,POS,Successful,January Salary
+T000064,CS0116,2024-05-31,23:13,Deposit,673.77,Seattle,WA,Mobile App,Successful,
+T000003,CS0052,2024-06-03,15:55,Deposit,5541.53,San Francisco,CA,Bank Teller,Successful,
+T000173,CS0157,2024-03-28,11:26,Deposit,4841.67,Los Angeles,CA,Mobile App,Successful,
+T000909,CS0116,2024-02-11,09:09,Transfer,5370.38,New York,NY,POS,Successful,
+T000420,CS0019,2024-06-10,11:45,Deposit,5493.41,Seattle,WA,Bank Teller,Pending,
+T000433,CS0064,2024-06-07,11:17,Transfer,2657.95,Dallas,TX,Online Banking,Successful,
+T000443,CS0163,2024-06-03,11:20,Deposit,4248.26,Los Angeles,CA,ATM,Successful,Electricity Bill Payment
+T000225,CS0128,2024-03-01,12:13,Foreign Currency Purchase,403.53,Long Beach,CA,Online Banking,Successful,
+T000059,CS0113,2024-03-15,14:43,Bill Payment,2715.15,Los Angeles,CA,Online Banking,Successful,
+T000021,CS0006,2024-01-24,11:13,Foreign Currency Purchase,5315.89,,,ATM,Successful,
+T000563,CS0176,2024-01-31,13:11,Transfer,7196.49,Houston,TX,POS,Successful,
+T000114,CS0096,2024-05-23,12:43,Transfer,2970.72,Houston,TX,Bank Teller,Successful,
+T000204,CS0066,2024-02-13,17:17,Transfer,717.09,,,Bank Teller,Successful,
+T000800,CS0006,2024-06-20,14:50,Deposit,5696.64,San Diego,CA,Mobile App,Successful,Online Shopping
+T000165,CS0103,2024-06-06,17:03,Withdrawal,2167.82,San Diego,CA,POS,Successful,
+T000668,CS0054,2024-04-13,15:28,Bill Payment,7146.39,Dallas,TX,Mobile App,Successful,
+T000099,CS0061,2024-03-29,09:52,Deposit,2681.42,San Francisco,CA,Online Banking,Successful,
+T000540,CS0189,2024-02-23,17:20,Transfer,3092.69,Sacramento,CA,Mobile App,Successful,
+T000590,CS0056,2024-02-24,10:55,Withdrawal,4308.96,San Diego,CA,ATM,Successful,
+T000285,CS0111,2024-01-11,16:37,Transfer,466.73,  San Francisco  ,CA,Online Banking,Successful,Online Shopping
+T000628,CS0161,2024-05-27,15:39,Deposit,3001.02,San Diego,CA,Mobile App,Successful,
+T000609,CS0079,2024-03-26,13:28,Deposit,4480.83,New York,NY,ATM,Successful,Electricity Bill Payment
+T000625,CS0164,2024-01-01,12:08,Deposit,6590.58,San Francisco,CA,POS,Successful,
+T000603,CS0059,2024-06-25,17:17,Foreign Currency Purchase,7876.15,San Francisco,CA,Bank Teller,Successful,
+T000417,CS0032,2024-01-11,10:05,Foreign Currency Purchase,910.50,San Francisco,CA,POS,Successful,January Salary
+T000760,CS0172,2024-05-28,16:14,Transfer,2568.03,DALLAS,TX,Online Banking,Successful,
+T000458,CS0124,12/01/2024,12:00,Deposit,5373.03,Long Beach,CA,Bank Teller,Successful,
+T000630,CS0130,2024-02-16,16:12,Withdrawal,181.52,Long Beach,CA,POS,Successful,
+T000483,CS0092,2024-03-03,13:09,Deposit,119.05,Houston,TX,Bank Teller,Successful,
+T000093,CS0005,2024-04-07,16:50,Bill Payment,3455.20,Dallas,TX,POS,Successful,
+T000708,CS0036,2024-02-22,14:56,Transfer,5580.83,San Francisco,CA,POS,Successful,
+T000582,CS0119,13/03/2024,15:23,Transfer,2711.34,Dallas,TX,Online Banking,Failed,
+T000766,CS0199,2024-05-30,11:53,Bill Payment,3461.75,Houston,TX,ATM,Pending,
+T000498,CS0057,2024-06-17,08:15,Foreign Currency Purchase,3861.24,Long Beach,CA,ATM,Successful,
+T000885,CS0080,2024-02-08,16:21,Transfer,3819.92,Seattle,WA,ATM,Pending,
+T000764,CS0200,2024-05-16,17:17,Transfer,1896.06,Dallas,TX,Bank Teller,Successful,
+T000985,CS0068,2024-03-15,12:50,Transfer,1304.58,Dallas,TX,Mobile App,Successful,
+T000545,CS0177,2024-03-08,11:40,Deposit,1935.43,Sacramento,CA,ATM,Successful,
+T000260,CS0195,26/04/2024,16:11,Withdrawal,1248.24,San Francisco,CA,POS,Successful,
+T000895,CS0081,2024-04-18,15:21,Foreign Currency Purchase,3314.72,,,POS,Successful,
+T000960,CS0062,2024-01-04,10:15,Deposit,1276.14,Sacramento,CA,Bank Teller,Successful,Electricity Bill Payment
+T000292,CS0098,2024-06-03,17:39,Transfer,5584.91,Miami,FL,ATM,Successful,
+T000047,CS0044,2024-03-31,15:11,Foreign Currency Purchase,5627.81,New York,NY,Online Banking,Successful,
+T000777,CS0041,2024-01-16,15:33,Deposit,3085.89,Los Angeles,CA,Online Banking,Successful,
+T000740,CS0135,2024-04-14,10:51,Transfer,3948.01,Sacramento,CA,ATM,Successful,Loan Repayment
+T000860,CS0189,2024-05-10,11:58,Transfer,889.42,Long Beach,CA,POS,Pending,Electricity Bill Payment
+T000188,CS0087,2024-06-09,10:44,Foreign Currency Purchase,2500.32,Houston,TX,Bank Teller,Successful,
+T000198,CS0148,2024-01-25,17:24,Transfer,3592.48,Houston,TX,Online Banking,Successful,Loan Repayment
+T000077,CS0110,2024-03-21,09:15,Foreign Currency Purchase,3061.31,New York,NY,Bank Teller,Successful,
+T000184,CS0187,2024-01-03,15:13,Deposit,5353.48,Houston,TX,Bank Teller,Successful,
+T000149,CS0141,2024-04-28,09:16,Transfer,3554.48,Houston,TX,Online Banking,Successful,
+T000823,CS0006,2024-04-11,12:04,Withdrawal,959.64,Los Angeles,CA,Mobile App,Successful,
+T000145,CS0085,2024-01-10,12:35,Transfer,2779.21,Dallas,TX,ATM,Failed,
+T000626,CS0022,2024-01-25,17:06,Withdrawal,7081.92,Sacramento,CA,POS,Successful,Loan Repayment
+T000115,CS0154,2024-04-13,08:41,Bill Payment,4496.31,Dallas,TX,POS,Successful,
+T000809,CS0102,2024-06-04,08:24,Withdrawal,2287.50,San Francisco,CA,Bank Teller,Successful,June Salary
+T000675,CS0051,2024-06-11,09:22,Foreign Currency Purchase,6679.19,Seattle,WA,Bank Teller,Successful,
+T000967,CS0101,2024-02-15,10:36,Bill Payment,7723.67,Houston,TX,Mobile App,Successful,
+T000223,CS0010,2024-06-14,15:57,Foreign Currency Purchase,4446.79,,,Bank Teller,Successful,
+T000133,CS0028,2024-03-06,14:13,Bill Payment,3630.53,San Francisco,CA,POS,Successful,
+T000005,CS0036,2024-06-29,09:01,Deposit,7810.62,Seattle,WA,Bank Teller,Successful,
+T000611,CS0123,2024-05-31,08:49,Bill Payment,5231.57,Long Beach,CA,ATM,Successful,
+T000122,CS0010,2024-04-06,16:39,Transfer,1162.86,New York,NY,ATM,Successful,
+T000319,CS0168,2024-06-08,17:08,Withdrawal,3040.20,Houston,TX,POS,Successful,
+T000857,CS0045,2024-01-10,16:31,Foreign Currency Purchase,5001.36,San Diego,CA,ATM,Successful,
+T000289,CS0105,2024-03-15,09:57,Bill Payment,139.29,Miami,FL,POS,Successful,
+T000935,CS0031,2024-01-01,08:56,Withdrawal,7504.55,Sacramento,CA,POS,Successful,
+T000763,CS0139,2024-06-26,10:55,Transfer,-84.38,San Francisco,CA,Bank Teller,Successful,
+T000735,CS0094,2024-01-13,10:05,Foreign Currency Purchase,853.00,San Diego,CA,Bank Teller,Successful,
+T000336,CS0039,2024-05-27,16:18,Bill Payment,5946.35,Sacramento,CA,,Successful,
+T000534,CS0050,2024-05-27,11:51,Deposit,1241.28,Long Beach,CA,ATM,Successful,
+T000322,CS0183,2024-02-09,16:05,Deposit,5130.31,Sacramento,CA,Bank Teller,Successful,Family Transfer
+T000822,CS0036,2024-04-13,10:38,Withdrawal,990.59,Miami,FL,ATM,Successful,Online Shopping
+T000492,CS0116,2024-03-31,09:22,Bill Payment,4628.20,San Diego,CA,Bank Teller,Successful,
+T000538,CS0190,2024-04-21,10:46,Withdrawal,5471.36,  San Francisco  ,CA,POS,Successful,
+T000654,CS0087,2024-04-26,14:50,Bill Payment,704.91,Houston,TX,ATM,Successful,
+T000453,CS0031,2024-06-27,08:44,Bill Payment,7118.20,Seattle,WA,,Successful,
+T000869,CS0028,2024-02-05,14:00,Transfer,1274.49,San Diego,CA,ATM,Successful,Electricity Bill Payment
+T000920,CS0185,2024-04-03,16:22,Deposit,489.17,Houston,TX,Online Banking,Successful,
+T000584,CS0188,2024-05-14,13:23,Transfer,6850.48,San Francisco,CA,Online Banking,Successful,Online Shopping
+T000774,CS0181,2024-04-17,08:07,Bill Payment,7424.78,Los Angeles,CA,POS,Successful,
+T000968,CS0059,2024-06-28,17:38,Withdrawal,51232.19,Miami,FL,Mobile App,Successful,
+T000808,CS0006,2024-03-27,14:27,Transfer,1384.83,  Dallas  ,TX,Online Banking,Successful,
+T000001,CS0076,2024-01-26,16:02,Deposit,6414.88,Dallas,TX,POS,Successful,
+T000690,CS0187,2024-03-09,11:50,Deposit,635.74,Miami,FL,Bank Teller,Successful,
+T000137,CS0004,2024-05-13,08:42,Transfer,1730.03,Sacramento,CA,Online Banking,Successful,
+T000008,CS0086,04/02/2024,10:53,Bill Payment,1959.20,Los Angeles,CA,,Successful,
+T000317,CS0185,2024-02-07,12:11,Withdrawal,6049.82,Seattle,WA,Online Banking,Successful,
+T000399,CS0002,2024-02-13,22:49,Bill Payment,7872.98,Dallas,TX,Mobile App,Successful,
+T000060,CS0178,2024-04-17,13:44,Foreign Currency Purchase,1176.35,Long Beach,CA,POS,Successful,
+T000551,CS0190,2024-03-10,16:46,Bill Payment,5818.44,Seattle,WA,POS,Successful,
+T000570,CS0072,2024-02-05,11:17,Withdrawal,7491.97,Miami,FL,POS,Successful,
+T000269,CS0032,2024-04-30,16:57,Deposit,7231.57,San Francisco,CA,Online Banking,Successful,Online Shopping
+T000335,CS0105,2024-04-27,13:01,Bill Payment,-177.59,San Francisco,CA,Mobile App,Pending,
+T000544,CS0057,2024-06-21,15:52,Withdrawal,2134.16,San Francisco,CA,,Successful,Loan Repayment
+T000976,CS0097,2024-05-31,15:35,Bill Payment,5125.47,  New York  ,NY,Mobile App,Pending,
+T000597,CS0193,2024-01-29,13:09,Withdrawal,1044.88,Houston,TX,ATM,Successful,
+T000990,CS0121,2024-01-01,09:59,Foreign Currency Purchase,2805.45,Houston,TX,Bank Teller,Successful,
+T000009,CS0080,2024-05-11,15:16,Transfer,3834.98,New York,NY,Online Banking,Successful,
+T000306,CS0180,2024-04-02,16:55,Withdrawal,4221.54,Sacramento,CA,Mobile App,Successful,
+T000825,CS0097,2024-02-01,16:18,Deposit,1813.33,Seattle,WA,ATM,Successful,
+T000917,CS0097,2024-01-06,08:05,Withdrawal,3851.44,Miami,FL,POS,Successful,Family Transfer
+T000549,CS0024,2024-06-29,16:04,Transfer,2132.73,Los Angeles,CA,Mobile App,Successful,
+T000428,CS0075,2024-03-17,08:47,Foreign Currency Purchase,6905.88,San Diego,CA,ATM,Failed,
+T000557,CS0174,2024-03-10,13:36,Withdrawal,2197.39,Seattle,WA,POS,Successful,
+T000446,CS0139,2024-03-27,10:30,Foreign Currency Purchase,3302.52,Houston,TX,POS,Successful,Online Shopping
+T000997,CS0056,2024-03-10,10:02,Withdrawal,6246.11,New York,NY,Mobile App,Successful,
+T000787,CS0028,2024-01-22,10:26,Transfer,1786.44,Sacramento,CA,POS,Successful,
+T000769,CS0128,2024-03-19,08:18,Deposit,1477.59,San Diego,CA,Bank Teller,Successful,March Salary
+T000729,CS0003,2024-01-29,12:18,Bill Payment,6483.76,Seattle,WA,Bank Teller,Successful,
+T000953,CS0010,2024-04-22,11:43,Deposit,2414.91,  Seattle  ,WA,POS,Successful,Family Transfer
+T000679,CS0189,2024-03-28,10:37,Bill Payment,7141.72,San Francisco,CA,Mobile App,Successful,
+T000524,CS0060,2024-03-19,13:46,Withdrawal,4729.44,Miami,FL,Online Banking,Successful,March Salary
+T000812,CS0145,2024-05-28,12:36,Withdrawal,4867.21,Sacramento,CA,POS,Successful,
+T000768,CS0164,2024-03-22,14:18,Transfer,3225.43,Los Angeles,CA,Mobile App,Successful,
+T000382,CS0127,2024-04-15,13:04,Transfer,4405.37,Miami,FL,Online Banking,Successful,
+T000079,CS0019,2024-01-05,11:02,Transfer,3078.14,San Diego,CA,ATM,Successful,
+T000178,CS0033,2024-03-01,09:13,Withdrawal,5082.79,San Diego,CA,POS,Successful,
+T000097,CS0170,2024-04-11,13:08,Withdrawal,6866.07,Miami,FL,POS,Successful,
+T000833,CS0140,2024-05-09,08:44,Bill Payment,2528.31,San Diego,CA,Mobile App,Successful,
+T000182,CS0112,2024-04-11,14:53,Bill Payment,6716.35,Long Beach,CA,POS,Successful,
+T000923,CS0198,05/04/2024,13:35,Transfer,13.01,Seattle,WA,Online Banking,Successful,
+T000658,CS0055,2024-01-26,11:45,Deposit,2221.82,  Seattle  ,WA,ATM,Failed,
+T000066,CS0108,2024-06-01,10:31,Foreign Currency Purchase,1862.09,San Diego,CA,Mobile App,Successful,Electricity Bill Payment
+T000161,CS0090,2024-05-30,17:06,Bill Payment,2498.59,,,ATM,Failed,
+T000722,CS0166,2024-06-11,12:31,Transfer,714.26,,,Mobile App,Successful,
+T000230,CS0120,2024-05-25,15:06,Bill Payment,4999.16,Miami,FL,POS,Successful,
+T000548,CS0187,2024-02-26,12:28,Bill Payment,5757.40,Long Beach,CA,POS,Successful,Loan Repayment
+T000588,CS0191,2024-05-07,14:16,Bill Payment,846.05,Miami,FL,Mobile App,Successful,
+T000280,CS0067,2024-06-09,09:23,Foreign Currency Purchase,-91.09,Los Angeles,CA,ATM,Successful,
+T000045,CS0073,2024-04-07,12:16,Deposit,1060.80,Miami,FL,Mobile App,Successful,Online Shopping
+T000042,CS0089,2024-06-13,13:44,Bill Payment,1976.39,San Diego,CA,Bank Teller,Successful,
+T000779,CS0134,2024-03-06,16:51,Deposit,-194.31,San Francisco,CA,Mobile App,Successful,
+T000552,CS0132,2024-01-06,09:16,Foreign Currency Purchase,1001.25,Long Beach,CA,ATM,Successful,
+T000671,CS0034,2024-05-04,17:33,Transfer,922.73,NEW YORK,NY,Online Banking,Successful,
+T000229,CS0173,2024-01-13,14:25,Withdrawal,6760.89,Miami,FL,Mobile App,Successful,
+T000110,CS0096,2024-01-15,12:45,Foreign Currency Purchase,5631.48,SEATTLE,WA,Mobile App,Successful,
+T000742,CS0034,2024-04-16,10:57,Transfer,4995.86,Dallas,TX,Online Banking,Successful,
+T000210,CS0035,2024-05-08,13:11,Bill Payment,2077.11,Long Beach,CA,Online Banking,Successful,
+T000937,CS0110,2024-05-20,15:30,Deposit,2596.55,Miami,FL,Mobile App,Successful,
+T000100,CS0097,2024-03-30,15:50,Foreign Currency Purchase,1748.51,Miami,FL,,Successful,
+T000348,CS0040,2024-03-19,08:39,Deposit,3202.01,Dallas,TX,Bank Teller,Successful,
+T000565,CS0071,2024-06-09,08:55,Bill Payment,5266.56,,,POS,Pending,
+T000820,CS0020,2024-01-21,13:52,Transfer,5669.34,New York,NY,Bank Teller,Successful,
+T000817,CS0088,2024-01-08,10:25,Foreign Currency Purchase,1576.24,Dallas,TX,POS,Successful,
+T000028,CS0144,2024-03-11,16:24,Bill Payment,1574.78,Sacramento,CA,Online Banking,Successful,
+T000527,CS0133,2024-03-07,11:08,Transfer,2948.27,San Francisco,CA,Bank Teller,Successful,
+T000886,CS0200,2024-02-26,16:14,Foreign Currency Purchase,2777.96,Dallas,TX,POS,Successful,Online Shopping
+T000266,CS0161,2024-04-28,03:04,Bill Payment,353.27,Sacramento,CA,POS,Successful,
+T000680,CS0001,2024-04-20,08:45,Transfer,2070.44,Miami,FL,ATM,Successful,
+T000344,CS0018,2024-01-12,17:28,Deposit,7733.30,Seattle,WA,ATM,Successful,January Salary
+T000078,CS0062,2024-05-06,17:04,Foreign Currency Purchase,-125.16,Houston,TX,POS,Successful,
+T000943,CS0002,2024-02-16,10:06,Foreign Currency Purchase,3787.71,San Diego,CA,ATM,Successful,
+T000442,CS0068,2024-02-04,13:03,Transfer,3005.15,  Los Angeles  ,CA,POS,Successful,
+T000834,CS0098,2024-01-20,15:31,Foreign Currency Purchase,1611.72,Seattle,WA,ATM,Successful,
+T000185,CS0140,2024-04-30,12:52,Bill Payment,7675.85,,,Mobile App,Successful,
+T000977,CS0167,2024-05-07,09:09,Deposit,2618.18,Dallas,TX,ATM,Successful,
+T000828,CS0063,2024-01-30,13:26,Transfer,4830.01,New York,NY,POS,Successful,
+T000304,CS0085,2024-05-29,11:59,Bill Payment,2300.97,Sacramento,CA,POS,Successful,
+T000741,CS0199,2024-06-12,17:50,Withdrawal,2627.21,LOS ANGELES,CA,ATM,Successful,
+T000638,CS0031,2024-03-02,17:26,Bill Payment,6950.06,Miami,FL,,Successful,
+T000973,CS0018,2024-06-14,14:43,Bill Payment,69.78,Miami,FL,POS,Successful,Family Transfer
+T000419,CS0035,2024-06-03,12:08,Foreign Currency Purchase,2800.97,Dallas,TX,ATM,Successful,
+T000942,CS0046,2024-01-03,13:22,Foreign Currency Purchase,4977.37,New York,NY,ATM,Successful,
+T000978,CS0056,2024-01-19,15:14,Transfer,1992.44,Los Angeles,CA,Online Banking,Successful,
+T000738,CS0015,2024-04-10,10:54,Withdrawal,3944.68,Seattle,WA,ATM,Successful,
+T000685,CS0108,2024-01-07,14:55,Withdrawal,-61.98,Los Angeles,CA,,Successful,
+T000475,CS0082,2024-05-12,10:32,Transfer,6737.78,Sacramento,CA,Bank Teller,Successful,
+T000251,CS0001,2024-04-08,15:07,Foreign Currency Purchase,3582.28,Sacramento,CA,Online Banking,Successful,
+T000447,CS0027,2024-05-10,08:58,Withdrawal,1584.44,Houston,TX,ATM,Successful,
+T000873,CS0150,2024-01-17,15:01,Transfer,4455.92,Dallas,TX,,Successful,
+T000412,CS0182,2024-03-18,10:28,Bill Payment,2344.22,  Long Beach  ,CA,POS,Successful,
+T000596,CS0137,2024-01-07,08:18,Bill Payment,430.49,Houston,TX,ATM,Successful,
+T000718,CS0042,2024-01-23,15:42,Foreign Currency Purchase,719.46,Los Angeles,CA,Online Banking,Successful,Family Transfer
+T000681,CS0016,2024-04-23,23:12,Deposit,2035.08,San Francisco,CA,Mobile App,Successful,
+T000776,CS0032,2024-04-04,16:43,Deposit,6820.81,Los Angeles,CA,Mobile App,Successful,
+T000324,CS0077,2024-03-21,15:39,Deposit,2011.96,Long Beach,CA,POS,Failed,
+T000981,CS0001,2024-02-05,14:19,Deposit,5332.18,Dallas,TX,ATM,Successful,
+T000944,CS0129,2024-04-21,16:35,Transfer,6111.32,Miami,FL,Online Banking,Successful,
+T000156,CS0113,2024-02-12,12:13,Withdrawal,7703.98,San Francisco,CA,Bank Teller,Successful,Loan Repayment
+T000044,CS0186,2024-06-20,13:19,Transfer,7963.53,San Francisco,CA,Mobile App,Successful,
+T000224,CS0091,2024-01-17,08:21,Bill Payment,6132.87,Seattle,WA,Bank Teller,Pending,
+T000421,CS0020,2024-03-10,16:26,Transfer,3583.12,Sacramento,CA,,Successful,Family Transfer
+T000788,CS0116,2024-02-10,17:13,Bill Payment,4780.96,Sacramento,CA,Online Banking,Successful,February Salary
+T000331,CS0127,2024-03-18,08:22,Deposit,5408.06,New York,NY,Online Banking,Successful,
+T000896,CS0104,2024-04-07,10:49,Bill Payment,1165.92,Dallas,TX,Bank Teller,Successful,Electricity Bill Payment
+T000120,CS0005,22/06/2024,11:44,Deposit,5406.53,Seattle,WA,Online Banking,Successful,
+T000293,CS0196,2024-01-09,09:24,Bill Payment,4937.52,New York,NY,Bank Teller,Successful,
+T000607,CS0114,2024-03-28,10:12,Transfer,5389.82,Sacramento,CA,Online Banking,Successful,
+T000992,CS0130,2024-06-26,16:53,Transfer,6993.40,Houston,TX,POS,Successful,
+T000162,CS0134,2024-01-02,13:26,Deposit,6287.36,Sacramento,CA,POS,Successful,
+T000743,CS0123,2024-01-18,16:10,Transfer,7637.43,San Diego,CA,Mobile App,Successful,
+T000587,CS0005,2024-06-30,12:46,Foreign Currency Purchase,6817.82,Seattle,WA,,Successful,
+T000378,CS0073,2024-02-22,09:29,Transfer,-113.65,Dallas,TX,Mobile App,Successful,
+T000670,CS0133,2024-04-20,11:24,Foreign Currency Purchase,7310.21,Seattle,WA,POS,Successful,
+T000029,CS0138,2024-03-10,10:06,Foreign Currency Purchase,547.09,San Diego,CA,Online Banking,Successful,March Salary
+T000138,CS0027,2024-06-06,11:47,Foreign Currency Purchase,7476.62,Sacramento,CA,ATM,Successful,
+T000620,CS0126,2024-06-03,14:12,Withdrawal,3865.95,Miami,FL,,Successful,Online Shopping
+T000829,CS0180,2024-01-16,11:57,Bill Payment,168.02,Houston,TX,Mobile App,Successful,
+T000971,CS0034,2024-02-07,11:44,Withdrawal,7647.80,SAN DIEGO,CA,POS,Successful,
+T000086,CS0163,2024-06-26,08:48,Bill Payment,1118.14,Long Beach,CA,ATM,Successful,Electricity Bill Payment
+T000556,CS0192,2024-02-01,09:02,Bill Payment,5634.73,Miami,FL,ATM,Successful,
+T000897,CS0031,2024-02-14,15:27,Bill Payment,4310.24,Los Angeles,CA,,Successful,February Salary
+T000409,CS0118,2024-03-21,11:31,Bill Payment,7146.15,New York,NY,Online Banking,Successful,
+T000083,CS0173,2024-01-30,08:54,Transfer,4114.21,Los Angeles,CA,Online Banking,Successful,
+T000429,CS0077,2024-03-31,10:25,Deposit,57005.77,Miami,FL,Mobile App,Pending,
+T000018,CS0008,21/01/2024,17:16,Withdrawal,6863.12,New York,NY,Bank Teller,Successful,
+T000158,CS0170,2024-03-13,17:30,Bill Payment,6453.46,Los Angeles,CA,Mobile App,Successful,
+T000581,CS0096,2024-05-01,13:07,Withdrawal,4119.50,San Francisco,CA,POS,Successful,
+T000368,CS0044,2024-05-14,14:56,Transfer,1406.40,Long Beach,CA,Bank Teller,Successful,
+T000957,CS0095,2024-04-29,17:43,Deposit,4311.75,Seattle,WA,Bank Teller,Successful,Electricity Bill Payment
+T000175,CS0016,2024-02-25,09:28,Deposit,5988.02,Sacramento,CA,Bank Teller,Successful,
+T000814,CS0027,16/03/2024,12:36,Foreign Currency Purchase,1882.38,Long Beach,CA,Mobile App,Successful,
+T000327,CS0125,30/04/2024,11:12,Deposit,548.77,HOUSTON,TX,ATM,Successful,
+T000486,CS0186,2024-03-18,14:05,Foreign Currency Purchase,507.44,Dallas,TX,ATM,Successful,
+T000510,CS0166,2024-06-15,08:58,Deposit,7765.85,Miami,FL,Bank Teller,Successful,
+T000464,CS0190,2024-03-03,10:54,Transfer,4289.24,San Francisco,CA,Online Banking,Successful,Electricity Bill Payment
+T000190,CS0116,2024-03-16,15:00,Foreign Currency Purchase,203.00,Seattle,WA,Mobile App,Successful,Loan Repayment
+T000275,CS0115,2024-04-01,11:37,Foreign Currency Purchase,2986.22,LONG BEACH,CA,ATM,Successful,
+T000239,CS0146,2024-05-03,15:44,Transfer,3002.25,Miami,FL,POS,Successful,May Salary
+T000425,CS0024,2024-06-11,09:10,Foreign Currency Purchase,5952.25,  Miami  ,FL,ATM,Successful,
+T000325,CS0004,2024-02-13,14:55,Foreign Currency Purchase,6624.25,Houston,TX,ATM,Successful,
+T000759,CS0012,2024-03-13,09:30,Bill Payment,6538.52,Seattle,WA,POS,Successful,
+T000982,CS0089,2024-04-19,13:02,Transfer,7507.79,Long Beach,CA,ATM,Successful,
+T000164,CS0087,2024-05-20,08:10,Bill Payment,-34.56,Los Angeles,CA,Online Banking,Successful,
+T000215,CS0135,2024-06-30,16:39,Withdrawal,1836.86,Houston,TX,Mobile App,Successful,
+T000674,CS0150,2024-05-26,15:42,Foreign Currency Purchase,914.79,Houston,TX,Bank Teller,Successful,
+T000650,CS0187,2024-01-31,14:36,Bill Payment,5095.91,Los Angeles,CA,Bank Teller,Successful,Loan Repayment
+T000438,CS0052,2024-05-16,11:26,Foreign Currency Purchase,6018.67,Houston,TX,Online Banking,Successful,
+T000407,CS0154,2024-01-17,14:41,Foreign Currency Purchase,2507.76,Long Beach,CA,Online Banking,Successful,Online Shopping
+T000961,CS0107,2024-01-30,12:13,Transfer,7064.92,Miami,FL,,Successful,
+T000719,CS0131,2024-01-04,17:33,Transfer,3432.92,Long Beach,CA,Mobile App,Successful,
+T000639,CS0007,2024-02-25,13:06,Deposit,7830.19,Miami,FL,Bank Teller,Successful,
+T000264,CS0152,2024-02-08,14:02,Transfer,5415.98,New York,NY,Online Banking,Failed,
+T000509,CS0052,2024-05-01,09:37,Bill Payment,4144.72,San Francisco,CA,,Failed,
+T000459,CS0026,2024-05-08,17:50,Bill Payment,403.67,Sacramento,CA,Online Banking,Successful,
+T000699,CS0172,2024-05-11,09:02,Bill Payment,2209.43,Long Beach,CA,Bank Teller,Successful,
+T000807,CS0156,2024-06-03,15:17,Deposit,2741.62,New York,NY,Bank Teller,Successful,
+T000195,CS0081,2024-05-20,13:26,Bill Payment,2586.74,Seattle,WA,POS,Successful,
+T000321,CS0025,2024-04-04,14:30,Deposit,4538.95,Houston,TX,ATM,Successful,
+T000900,CS0195,2024-05-02,17:46,Bill Payment,4954.14,San Diego,CA,Mobile App,Successful,May Salary
+T000627,CS0096,2024-06-18,08:47,Bill Payment,1958.06,New York,NY,Mobile App,Successful,
+T000074,CS0065,2024-01-22,10:03,Bill Payment,2516.10,Dallas,TX,Online Banking,Successful,
+T000358,CS0083,2024-04-20,09:43,Foreign Currency Purchase,468.70,,,POS,Successful,
+T000701,CS0123,2024-05-23,11:04,Foreign Currency Purchase,-14.47,  Seattle  ,WA,Bank Teller,Successful,Family Transfer
+T000520,CS0059,2024-01-06,11:34,Foreign Currency Purchase,7925.39,New York,NY,ATM,Successful,
+T000785,CS0116,2024-05-22,09:40,Foreign Currency Purchase,1849.57,Los Angeles,CA,Mobile App,Successful,
+T000387,CS0028,2024-04-01,13:00,Bill Payment,7066.81,Sacramento,CA,Online Banking,Successful,
+T000700,CS0014,2024-06-14,12:13,Foreign Currency Purchase,-64.71,Houston,TX,ATM,Successful,
+T000014,CS0023,2024-06-23,13:45,Transfer,3222.76,Los Angeles,CA,Mobile App,Successful,Loan Repayment
+T000384,CS0042,2024-02-13,10:18,Transfer,835.07,New York,NY,Bank Teller,Successful,
+T000881,CS0016,2024-01-07,15:20,Bill Payment,1932.91,Long Beach,CA,POS,Successful,
+T000011,CS0090,24/04/2024,13:39,Bill Payment,617.88,San Francisco,CA,POS,Successful,
+T000171,CS0139,2024-01-11,13:31,Foreign Currency Purchase,5490.26,Sacramento,CA,Mobile App,Successful,
+T000824,CS0119,2024-01-03,10:43,Transfer,4080.39,San Francisco,CA,POS,Successful,
+T000959,CS0147,2024-03-26,12:32,Transfer,4287.31,Seattle,WA,Bank Teller,Successful,
+T000476,CS0008,2024-06-07,09:36,Bill Payment,4873.63,Houston,TX,Mobile App,Successful,
+T000278,CS0164,2024-03-10,17:48,Withdrawal,3110.09,San Diego,CA,Bank Teller,Successful,Family Transfer
+T000013,CS0030,2024-01-07,14:58,Foreign Currency Purchase,7561.55,Miami,FL,ATM,Successful,
+T000339,CS0161,2024-05-09,09:28,Deposit,-117.74,Long Beach,CA,POS,Successful,
+T000595,CS0041,2024-03-03,08:47,Transfer,5582.96,Miami,FL,ATM,Successful,
+T000614,CS0006,2024-02-05,14:51,Bill Payment,649.32,San Diego,CA,Online Banking,Successful,
+T000521,CS0158,2024-04-04,08:15,Withdrawal,-142.60,San Diego,CA,Online Banking,Successful,
+T000512,CS0199,2024-06-17,13:37,Foreign Currency Purchase,4337.49,San Francisco,CA,Mobile App,Successful,
+T000532,CS0012,2024-03-15,08:06,Foreign Currency Purchase,7687.50,San Diego,CA,Mobile App,Successful,
+T000861,CS0030,2024-02-23,15:26,Bill Payment,1238.58,Seattle,WA,Online Banking,Successful,Family Transfer
+T000515,CS0172,2024-01-25,08:23,Bill Payment,3660.36,Los Angeles,CA,POS,Successful,
+T000313,CS0183,2024-04-08,12:04,Transfer,2523.59,Miami,FL,POS,Pending,
+T000019,CS0117,2024-01-19,14:30,Bill Payment,3358.33,Houston,TX,ATM,Successful,
+T000854,CS0139,2024-02-22,12:26,Transfer,7916.71,,,Bank Teller,Successful,
+T000899,CS0092,2024-04-23,12:28,Withdrawal,2827.25,Los Angeles,CA,Mobile App,Successful,
+T000454,CS0107,2024-02-08,10:47,Foreign Currency Purchase,4420.69,Houston,TX,Online Banking,Successful,
+T000310,CS0147,27/02/2024,16:41,Foreign Currency Purchase,4967.25,Long Beach,CA,Online Banking,Successful,
+T000302,CS0010,2024-02-21,12:50,Deposit,455.47,Miami,FL,Online Banking,Successful,
+T000956,CS0118,2024-02-17,13:34,Withdrawal,2174.25,New York,NY,Online Banking,Successful,Online Shopping
+T000208,CS0135,2024-02-04,10:41,Foreign Currency Purchase,5986.40,San Diego,CA,Bank Teller,Pending,
+T000201,CS0019,2024-03-09,17:05,Transfer,3741.93,Long Beach,CA,Online Banking,Successful,
+T000837,CS0076,2024-02-17,10:43,Foreign Currency Purchase,4204.47,Long Beach,CA,POS,Successful,
+T000553,CS0187,2024-04-10,09:28,Withdrawal,-81.89,Miami,FL,Bank Teller,Successful,Loan Repayment
+T000709,CS0030,2024-03-24,16:59,Bill Payment,2354.26,Seattle,WA,Online Banking,Successful,
+T000002,CS0061,2024-04-23,15:14,Foreign Currency Purchase,5038.02,Long Beach,CA,ATM,Successful,
+T000754,CS0061,2024-03-20,15:09,Withdrawal,1265.99,Los Angeles,CA,Mobile App,Successful,
+T000758,CS0198,2024-05-08,16:17,Foreign Currency Purchase,6342.31,Seattle,WA,Online Banking,Successful,
+T000200,CS0122,2024-05-26,12:05,Bill Payment,1401.89,Los Angeles,CA,ATM,Successful,
+T000931,CS0025,2024-06-02,13:51,Deposit,4179.55,New York,NY,Online Banking,Successful,
+T000197,CS0092,2024-02-09,17:15,Withdrawal,6127.56,Dallas,TX,Online Banking,Successful,
+T000871,CS0086,2024-01-21,12:23,Foreign Currency Purchase,2144.06,Dallas,TX,,Successful,
+T000392,CS0018,2024-02-19,11:08,Transfer,2196.44,Long Beach,CA,ATM,Successful,
+T000662,CS0023,2024-05-22,16:02,Bill Payment,410.36,Dallas,TX,Online Banking,Successful,
+T000901,CS0178,2024-02-29,13:51,Deposit,4610.90,Sacramento,CA,ATM,Successful,Electricity Bill Payment
+T000606,CS0064,2024-03-28,12:40,Bill Payment,1958.15,MIAMI,FL,POS,Successful,
+T000267,CS0189,2024-01-15,13:56,Transfer,6649.89,New York,NY,POS,Successful,
+T000831,CS0102,2024-04-26,16:37,Foreign Currency Purchase,4618.67,Seattle,WA,POS,Successful,
+T000702,CS0095,2024-02-25,13:04,Deposit,-15.74,San Francisco,CA,Mobile App,Successful,
+T000329,CS0030,2024-05-06,15:44,Bill Payment,2065.75,Miami,FL,Mobile App,Successful,
+T000696,CS0062,2024-01-15,08:41,Withdrawal,2500.23,Los Angeles,CA,Bank Teller,Failed,
+T000386,CS0087,2024-02-19,09:51,Withdrawal,5504.93,San Francisco,CA,Mobile App,Successful,
+T000181,CS0001,2024-05-13,13:18,Bill Payment,5284.08,Miami,FL,Bank Teller,Successful,
+T000385,CS0013,2024-06-11,09:24,Deposit,524.53,Dallas,TX,Bank Teller,Pending,Family Transfer
+T000116,CS0122,2024-06-20,10:53,Foreign Currency Purchase,1375.79,Sacramento,CA,Mobile App,Successful,
+T000148,CS0022,2024-03-19,13:13,Bill Payment,1531.60,Los Angeles,CA,Bank Teller,Successful,
+T000154,CS0017,2024-03-08,11:33,Deposit,500.62,New York,NY,POS,Successful,
+T000297,CS0147,2024-04-09,15:06,Withdrawal,7168.02,Houston,TX,ATM,Successful,
+T000878,CS0044,2024-01-28,10:42,Transfer,2788.27,San Francisco,CA,POS,Successful,
+T000370,CS0193,2024-06-14,16:29,Withdrawal,7459.24,Miami,FL,Bank Teller,Successful,
+T000022,CS0094,2024-04-13,17:35,Withdrawal,4150.39,San Diego,CA,POS,Successful,
+T000168,CS0148,2024-03-05,17:30,Withdrawal,4928.85,Miami,FL,ATM,Successful,
+T000187,CS0084,2024-01-04,09:25,Withdrawal,23607.20,Seattle,WA,POS,Successful,
+T000006,CS0017,2024-01-29,16:01,Foreign Currency Purchase,3129.51,DALLAS,TX,POS,Successful,January Salary
+T000571,CS0044,2024-01-10,10:34,Foreign Currency Purchase,3727.04,Sacramento,CA,POS,Successful,
+T000226,CS0135,2024-03-20,09:52,Foreign Currency Purchase,7782.02,New York,NY,POS,Pending,
+T000256,CS0055,2024-01-12,09:17,Withdrawal,3974.06,San Diego,CA,POS,Successful,
+T000261,CS0029,2024-03-24,14:55,Withdrawal,5059.22,Seattle,WA,Mobile App,Successful,
+T000767,CS0096,2024-06-15,08:20,Bill Payment,6386.99,San Diego,CA,Mobile App,Successful,Family Transfer
+T000398,CS0043,2024-04-19,16:42,Bill Payment,7815.10,San Francisco,CA,Bank Teller,Successful,
+T000505,CS0076,2024-01-14,14:42,Transfer,5564.07,Miami,FL,Bank Teller,Successful,
+T000928,CS0115,2024-02-19,12:57,Deposit,5877.11,Sacramento,CA,Mobile App,Successful,
+T000146,CS0017,29/05/2024,13:59,Foreign Currency Purchase,3237.73,Seattle,WA,ATM,Pending,Electricity Bill Payment
+T000180,CS0035,2024-06-27,15:40,Foreign Currency Purchase,5733.46,Sacramento,CA,Mobile App,Successful,
+T000177,CS0019,2024-01-21,13:41,Deposit,4248.17,Sacramento,CA,Bank Teller,Successful,
+T000105,CS0122,2024-03-17,08:32,Foreign Currency Purchase,7276.98,Seattle,WA,ATM,Successful,Loan Repayment
+T000506,CS0124,2024-06-25,17:43,Foreign Currency Purchase,2203.86,San Diego,CA,ATM,Successful,
+T000113,CS0154,2024-01-03,12:45,Deposit,3746.24,Miami,FL,POS,Successful,
+T000783,CS0003,2024-05-30,17:56,Bill Payment,2543.65,Seattle,WA,POS,Successful,
+T000919,CS0025,2024-05-18,16:09,Deposit,4327.17,Los Angeles,CA,Mobile App,Successful,Online Shopping
+T000908,CS0027,2024-03-11,12:24,Withdrawal,7828.50,Seattle,WA,Bank Teller,Successful,
+T000753,CS0041,2024-06-13,15:38,Withdrawal,3638.31,Los Angeles,CA,Bank Teller,Successful,
+T000326,CS0179,2024-02-18,10:41,Withdrawal,5784.99,,,Mobile App,Successful,
+T000993,CS0168,2024-01-23,15:56,Deposit,405.08,Sacramento,CA,Mobile App,Successful,January Salary
+T000183,CS0106,2024-02-18,12:07,Bill Payment,6688.77,,,Online Banking,Successful,Loan Repayment
+T000364,CS0169,2024-06-22,16:54,Transfer,2153.48,Long Beach,CA,ATM,Successful,
+T000712,CS0158,31/05/2024,08:31,Deposit,5087.21,Dallas,TX,ATM,Successful,
+T000258,CS0184,2024-05-07,12:22,Bill Payment,40241.24,Long Beach,CA,Online Banking,Successful,
+T000633,CS0036,2024-02-06,11:25,Withdrawal,2078.31,Long Beach,CA,Bank Teller,Successful,
+T000635,CS0194,2024-03-28,08:24,Deposit,6283.16,Los Angeles,CA,ATM,Successful,
+T000602,CS0052,2024-04-03,09:21,Foreign Currency Purchase,5743.88,San Diego,CA,Online Banking,Successful,Electricity Bill Payment
+T000107,CS0151,2024-05-13,10:09,Foreign Currency Purchase,1077.93,San Francisco,CA,Bank Teller,Successful,
+T000361,CS0016,2024-04-23,14:04,Transfer,3168.64,Dallas,TX,ATM,Failed,
+T000155,CS0097,2024-06-16,09:33,Deposit,5546.50,Dallas,TX,ATM,Pending,
+T000613,CS0075,25/06/2024,09:55,Deposit,4789.17,Long Beach,CA,ATM,Successful,
+T000231,CS0084,2024-04-26,09:22,Bill Payment,3745.23,Seattle,WA,ATM,Successful,
+T000955,CS0153,2024-06-24,14:09,Withdrawal,7638.62,San Francisco,CA,ATM,Successful,Online Shopping
+T000645,CS0100,2024-03-07,12:27,Deposit,2522.13,Houston,TX,Mobile App,Successful,
+T000818,CS0004,2024-05-23,10:49,Withdrawal,3618.93,San Francisco,CA,Bank Teller,Successful,
+T000037,CS0173,2024-03-19,08:47,Withdrawal,3701.35,San Francisco,CA,Online Banking,Successful,Loan Repayment
+T000711,CS0054,2024-02-17,09:16,Bill Payment,3840.78,DALLAS,TX,Bank Teller,Successful,
+T000299,CS0130,2024-03-17,11:26,Bill Payment,7212.82,  San Diego  ,CA,POS,Successful,
+T000497,CS0090,2024-05-19,13:29,Transfer,3585.49,San Diego,CA,POS,Successful,Loan Repayment
+T000845,CS0162,2024-03-27,13:50,Deposit,3094.73,Los Angeles,CA,POS,Successful,
+T000884,CS0149,2024-06-17,12:40,Transfer,7539.79,Sacramento,CA,POS,Successful,
+T000051,CS0011,2024-02-28,17:30,Deposit,3012.48,San Diego,CA,,Successful,
+T000876,CS0107,2024-04-07,09:26,Bill Payment,5209.17,Sacramento,CA,POS,Successful,April Salary
+T000466,CS0082,25/05/2024,14:03,Deposit,2293.59,New York,NY,ATM,Successful,
+T000076,CS0037,2024-01-18,03:10,Bill Payment,1627.37,Dallas,TX,Mobile App,Successful,
+T000921,CS0182,27/05/2024,09:40,Bill Payment,3676.03,Dallas,TX,Mobile App,Successful,Electricity Bill Payment
+T001000,CS0130,2024-02-07,11:28,Foreign Currency Purchase,2002.45,San Francisco,CA,Online Banking,Successful,
+T000913,CS0005,2024-04-27,10:00,Deposit,3539.16,Seattle,WA,,Successful,
+T000939,CS0101,2024-02-17,12:11,Foreign Currency Purchase,6151.13,Los Angeles,CA,Bank Teller,Successful,Loan Repayment
+T000686,CS0041,2024-03-18,12:14,Withdrawal,4649.76,Dallas,TX,Online Banking,Successful,
+T000052,CS0020,2024-03-17,14:43,Foreign Currency Purchase,1504.71,San Francisco,CA,Online Banking,Successful,
+T000629,CS0172,2024-03-28,13:27,Transfer,2440.74,Miami,FL,Bank Teller,Successful,
+T000761,CS0129,2024-06-12,08:31,Foreign Currency Purchase,3089.62,San Francisco,CA,ATM,Successful,
+T000941,CS0117,2024-03-26,16:50,Foreign Currency Purchase,1999.89,San Francisco,CA,ATM,Successful,
+T000827,CS0151,2024-05-17,11:16,Foreign Currency Purchase,6149.38,San Diego,CA,POS,Successful,
+T000426,CS0174,2024-05-16,17:12,Transfer,3707.06,Long Beach,CA,POS,Successful,
+T000567,CS0082,2024-06-30,13:33,Transfer,7171.62,New York,NY,POS,Successful,
+T000705,CS0001,15/06/2024,14:35,Bill Payment,7974.81,New York,NY,Bank Teller,Successful,
