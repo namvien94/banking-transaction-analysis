@@ -81,9 +81,9 @@ Most recorded transactions occur between **8 AM and 5 PM**. POS reaches its high
 
 ### How does transaction value vary by age?
 
-Customers aged **51–65 contribute the highest total transaction value at $1.22M**, while customers aged **26–35 have the highest transaction value per customer at $22,821**. Customers aged **66+ average $4,910 per transaction**, about 22% above the $4,027 average for customers aged 18–25.
+Customers aged 51–65 have the highest **average transaction value** at approximately $4,930, closely followed by customers aged 66+ at $4,910.
 
-Total value, value per customer, and value per transaction answer different questions; viewing them together avoids mistaking a larger customer group for higher individual activity.
+Customers aged 26–35 lead in **average transaction value per customer** at approximately $22,821, followed by ages 51–65 at $22,549.
 
 ![Transaction value by age group](images/transaction_value_by_age_group.png)
 
@@ -95,7 +95,7 @@ Mobile App represents **23.7% of transactions among customers aged 18–25**. AT
 
 ## Geographic Transaction Analysis
 
-**California leads with $2.02M in recorded transaction value**, followed by **Texas at $727K**. The notebook includes an interactive Plotly state map for comparing transaction value, transaction counts, and customer counts.
+**California leads with $2.02M in recorded transaction value**, followed by **Texas at $727K**. 
 
 A higher state total may reflect a larger customer base, so I would compare value per customer and confirm geographic coverage before treating the difference as a growth opportunity.
 
