@@ -4,7 +4,7 @@
 
 Which customer groups contribute the most transaction value, how do customers use banking channels, and where should the bank investigate opportunities for better service and engagement?
 
-I built an ETL pipeline and analyzed successful transactions by month, customer segment, demographics, channel, time of day, and state. The findings point to opportunities to test engagement with high-value customers and tailor services to observed channel usage. They also reveal a sharp drop in recorded activity after June that needs a data coverage check before it can be treated as a business trend.
+*I built an ETL pipeline and analyzed successful transactions by month, customer segment, demographics, channel, time of day, and state. The findings point to opportunities to test engagement with high-value customers and tailor services to observed channel usage. They also reveal a sharp drop in recorded activity after June that needs a data coverage check before it can be treated as a business trend.*
 
 ## At a Glance
 
@@ -16,7 +16,7 @@ I built an ETL pipeline and analyzed successful transactions by month, customer 
 
 | Successful Transactions | Transaction Value | Average Transaction Value | Active Customers | Digital Channel Share |
 |---:|---:|---:|---:|---:|
-| 901 | $4.20M | $4,662 | 198 | 42.1% of known-channel transactions |
+| 901 | $4.20M | $4,662 | 198 | 42.1% |
 
 ### Monthly Transaction Trend
 
