@@ -10,11 +10,11 @@ I built an ETL pipeline and analyzed successful transactions by month, customer 
 
 | Successful Transactions | Transaction Value | Average Transaction Value | Active Customers | Digital Channel Share |
 |---:|---:|---:|---:|---:|
-| 901 | USD 4.20M | USD 4,662 | 198 | 42.1% of known-channel transactions |
+| 901 | $4.20M | $4,662 | 198 | 42.1% of known-channel transactions |
 
 ### Monthly Transaction Trend
 
-Transaction value and volume were relatively stable from January through June 2024. Value peaked at **USD 847,772 in June**, then recorded activity fell sharply: only a handful of transactions appear in each later month. I would verify whether July–December data is complete before interpreting the decline or making staffing and budget decisions from it.
+Transaction value and volume were relatively stable from January through June 2024. Value peaked at **$847,772 in June**, then recorded activity fell sharply: only a handful of transactions appear in each later month. I would verify whether July–December data is complete before interpreting the decline or making staffing and budget decisions from it.
 
 ![2024 monthly transaction trends](images/monthly_transaction_trends_2024.png)
 
@@ -22,7 +22,7 @@ Transaction value and volume were relatively stable from January through June 20
 
 ### Which segments contribute the most?
 
-**VIP customers generate USD 1.20M, or 28.6% of transaction value**, followed by **Large Business customers at USD 1.13M, or 27.0%**. Together, these two segments account for about 55.6% of the recorded total.
+**VIP customers generate $1.20M, or 28.6% of transaction value**, followed by **Large Business customers at $1.13M, or 27.0%**. Together, these two segments account for about 55.6% of the recorded total.
 
 This concentration makes them sensible groups for testing personalized service and retention efforts. Their transaction value alone does not show which customers are at risk of leaving or which offers would be effective.
 
@@ -30,7 +30,7 @@ This concentration makes them sensible groups for testing personalized service a
 
 ### How does transaction value vary by gender?
 
-Male customers account for **59.9% of transaction value**. Average transaction value is **USD 5,156 for male customers versus USD 4,077 for female customers**; transaction value per customer is **USD 24,914 versus USD 17,358**. Customer counts are similar at 101 and 97, respectively.
+Male customers account for **59.9% of transaction value**. Average transaction value is **$5,156 for male customers versus $4,077 for female customers**; transaction value per customer is **$24,914 versus $17,358**. Customer counts are similar at 101 and 97, respectively.
 
 These are descriptive differences. Further analysis of customer mix and transaction types would be needed before using them to guide any targeted offer.
 
@@ -38,7 +38,7 @@ These are descriptive differences. Further analysis of customer mix and transact
 
 ### Who are the highest-value individual customers?
 
-Five of the top 10 customers by transaction value are in the VIP segment. **Michael Anderson**, a Large Business customer, has the highest recorded individual total at approximately **USD 109,983**, or **2.62% of overall transaction value**.
+Five of the top 10 customers by transaction value are in the VIP segment. **Michael Anderson**, a Large Business customer, has the highest recorded individual total at approximately **$109,983**, or **2.62% of overall transaction value**.
 
 The top-customer view helps identify accounts for relationship review, while the segment view shows whether value is concentrated more broadly.
 
@@ -70,7 +70,7 @@ Most recorded transactions occur between **8 AM and 5 PM**. POS reaches its high
 
 ### How does transaction value vary by age?
 
-Customers aged **51–65 contribute the highest total transaction value at USD 1.22M**, while customers aged **26–35 have the highest transaction value per customer at USD 22,821**. Customers aged **66+ average USD 4,910 per transaction**, about 22% above the USD 4,027 average for customers aged 18–25.
+Customers aged **51–65 contribute the highest total transaction value at $1.22M**, while customers aged **26–35 have the highest transaction value per customer at $22,821**. Customers aged **66+ average $4,910 per transaction**, about 22% above the $4,027 average for customers aged 18–25.
 
 Total value, value per customer, and value per transaction answer different questions; viewing them together avoids mistaking a larger customer group for higher individual activity.
 
@@ -80,15 +80,15 @@ Total value, value per customer, and value per transaction answer different ques
 
 Mobile App represents **23.7% of transactions among customers aged 18–25**. ATM represents **25.5% among customers aged 66+**. These observed patterns suggest testing age-relevant communication and offering digital support where customers want it, while keeping other channels available.
 
-The heatmap includes `Unknown` channel values in each age group's percentage distribution.
-
 ![Share of transactions by channel and age group](images/channel_share_by_age_group.png)
 
 ## Geographic Transaction Analysis
 
-**California leads with USD 2.02M in recorded transaction value**, followed by **Texas at USD 727K**. The notebook includes an interactive Plotly state map for comparing transaction value, transaction counts, and customer counts.
+**California leads with $2.02M in recorded transaction value**, followed by **Texas at $727K**. The notebook includes an interactive Plotly state map for comparing transaction value, transaction counts, and customer counts.
 
 A higher state total may reflect a larger customer base, so I would compare value per customer and confirm geographic coverage before treating the difference as a growth opportunity.
+
+![Transaction value by state](images/transaction_value_by_state.png)
 
 ## Recommended Actions
 
