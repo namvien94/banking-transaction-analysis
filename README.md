@@ -6,6 +6,12 @@ Which customer groups contribute the most transaction value, how do customers us
 
 I built an ETL pipeline and analyzed successful transactions by month, customer segment, demographics, channel, time of day, and state. The findings point to opportunities to test engagement with high-value customers and tailor services to observed channel usage. They also reveal a sharp drop in recorded activity after June that needs a data coverage check before it can be treated as a business trend.
 
+## At a Glance
+
+- **Customer value is concentrated:** VIP and Large Business customers generate 55.6% of total transaction value, making them strong candidates for a measured retention pilot.
+- **Channel behavior differs by age:** Mobile App leads among customers aged 18–25 (23.7% of their transactions), while ATM leads among customers aged 66+ (25.5%). Outreach and service options should reflect those patterns.
+- **Digital banking could extend service beyond business hours:** Most transactions took place between 8 AM and 5 PM, but some occurred outside those hours, suggesting an opportunity to help more customers bank when it suits them. Test evening bill-pay reminders or targeted digital promotions to see whether customers engage more outside business hours.
+
 ## KPI Overview
 
 | Successful Transactions | Transaction Value | Average Transaction Value | Active Customers | Digital Channel Share |
@@ -22,7 +28,8 @@ Transaction value and volume were relatively stable from January through June 20
 
 ### Which segments contribute the most?
 
-**VIP customers generate $1.20M, or 28.6% of transaction value**, followed by **Large Business customers at $1.13M, or 27.0%**. Together, these two segments account for about 55.6% of the recorded total.
+**VIP customers generate $1.20M, or 28.6% of transaction value**, followed by **Large Business customers at $1.13M, or 27.0%**.  
+Together, these two segments account for about 55.6% of the recorded total.
 
 This concentration makes them sensible groups for testing personalized service and retention efforts. Their transaction value alone does not show which customers are at risk of leaving or which offers would be effective.
 
@@ -38,7 +45,9 @@ These are descriptive differences. Further analysis of customer mix and transact
 
 ### Who are the highest-value individual customers?
 
-Five of the top 10 customers by transaction value are in the VIP segment. **Michael Anderson**, a Large Business customer, has the highest recorded individual total at approximately **$109,983**, or **2.62% of overall transaction value**.
+Five of the top 10 customers by transaction value are in the VIP segment.  
+
+**Michael Anderson**, a Large Business customer, has the highest recorded individual total at approximately **$109,983**, or **2.62% of overall transaction value**.
 
 The top-customer view helps identify accounts for relationship review, while the segment view shows whether value is concentrated more broadly.
 
@@ -48,7 +57,9 @@ The top-customer view helps identify accounts for relationship review, while the
 
 ### Which channels are used most often?
 
-Online Banking has **182 transactions (20.2%)**, followed closely by Mobile App with **181 (20.1%)**. POS, ATM, and Bank Teller also account for substantial activity, so customers use a mix of digital and in-person channels. The chart percentages use all 901 successful transactions as the denominator, including 38 with an `Unknown` channel.
+Online Banking has **182 transactions (20.2%)**, followed closely by Mobile App with **181 (20.1%)**.  
+
+POS, ATM, and Bank Teller also account for substantial activity, so customers use a mix of digital and in-person channels.  
 
 ![Transaction volume by channel](images/transaction_volume_by_channel.png)
 
